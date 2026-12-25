@@ -95949,6 +95949,41 @@
       "id": 3015,
       "active": true,
       "file": "solutions/32050/32050.98-11-133.txt"
+    },
+    {
+      "puzzle": "63534",
+      "score": [
+        418,
+        9,
+        121
+      ],
+      "category": "c",
+      "sha256": "686c77a265d8e80237e6af20a985090475224e9f44cec672b041db111aeac7ad",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1948731892..1948736891"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 4654,
+        "ran": 6000,
+        "first_failure": 1
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        2748
+      ],
+      "source": {
+        "pr": 518,
+        "head": "1c6e8bb48a0d1224de3a904f2206891a156cab78",
+        "submitter": "gregbartell"
+      },
+      "id": 3016,
+      "active": true,
+      "file": "solutions/63534/63534.418-9-121-c.txt"
     }
   ],
   "upstream": {
