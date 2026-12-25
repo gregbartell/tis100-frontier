@@ -6871,8 +6871,8 @@
         "upstream_score": "117/4/43/c"
       },
       "id": 237,
-      "active": true,
-      "file": "solutions/40196/40196.117-4-43-c.txt"
+      "active": false,
+      "file": "archive/237.txt"
     },
     {
       "puzzle": "40196",
@@ -6929,8 +6929,8 @@
         "upstream_score": "118/4/41/c"
       },
       "id": 239,
-      "active": true,
-      "file": "solutions/40196/40196.118-4-41-c.txt"
+      "active": false,
+      "file": "archive/239.txt"
     },
     {
       "puzzle": "40196",
@@ -95493,6 +95493,41 @@
       "id": 3002,
       "active": true,
       "file": "solutions/UNKNOWN/UNKNOWN.297-5-45-c.txt"
+    },
+    {
+      "puzzle": "40196",
+      "score": [
+        117,
+        4,
+        40
+      ],
+      "category": "c",
+      "sha256": "81e05c586c24b5ea2f5d4925884d8779eaf94ca1358f86cba71370c56b80252c",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "147312295..147317294"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 1914,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "method": "ai",
+      "model": "Claude Opus 5.6",
+      "credits": "easone / LongingForRest / Astra 6.3 / Claude Opus 5.6",
+      "based_on": [
+        2835
+      ],
+      "source": {
+        "pr": 505,
+        "head": "580b7267fcf75e65f0a243f244acedee87498d26",
+        "submitter": "gregbartell"
+      },
+      "id": 3003,
+      "active": true,
+      "file": "solutions/40196/40196.117-4-40-c.txt"
     }
   ],
   "upstream": {
