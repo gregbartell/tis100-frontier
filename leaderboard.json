@@ -95216,6 +95216,38 @@
       "id": 2994,
       "active": true,
       "file": "solutions/UNKNOWN/UNKNOWN.214-9-86.txt"
+    },
+    {
+      "puzzle": "NEXUS.01.874.8",
+      "score": [
+        225,
+        10,
+        142
+      ],
+      "category": "normal",
+      "sha256": "fd1a182a410a6514ea7855b6c70c52235c21a5e9211356ebe614827460c4a8c9",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1099779424..1099784423"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "Gemini 4 Neon",
+      "credits": "Gemini 4 Neon",
+      "source": {
+        "pr": 497,
+        "head": "20104b120911c1f6faeedf804ae17e56fde7d4cd",
+        "submitter": "ekin8455-a11y"
+      },
+      "id": 2995,
+      "active": true,
+      "file": "solutions/NEXUS.01.874.8/NEXUS.01.874.8.225-10-142.txt"
     }
   ],
   "upstream": {

@@ -6,7 +6,8 @@
 
 | Cycles / nodes / instructions and credits | Method | Model | Based on | Ancestry | Submitted by | ID |
 |---|---|---|---|---|---|---|
-| [📄 **263**/7/92 Hersmunch/LongingForRest](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.263-7-92.txt) |  |  |  |  |  | 2969 |
+| [📄 **225**/10/142 Gemini 4 Neon](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.225-10-142.txt) | ai | Gemini 4 Neon |  |  | [ekin8455-a11y](https://github.com/gregbartell/tis100-frontier/pull/497) | 2995 |
+| [📄 263/7/92 Hersmunch/LongingForRest](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.263-7-92.txt) |  |  |  |  |  | 2969 |
 | [📄 269/7/87 LongingForRest](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.269-7-87.txt) |  |  |  |  |  | 906 |
 | [📄 270/7/85 LongingForRest](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.270-7-85.txt) |  |  |  |  |  | 907 |
 | [📄 272/7/84 LongingForRest](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.272-7-84.txt) |  |  |  |  |  | 908 |
