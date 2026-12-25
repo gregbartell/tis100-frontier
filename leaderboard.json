@@ -95318,6 +95318,41 @@
       "id": 2997,
       "active": true,
       "file": "solutions/63534/63534.421-8-115-c.txt"
+    },
+    {
+      "puzzle": "63534",
+      "score": [
+        443,
+        8,
+        114
+      ],
+      "category": "normal",
+      "sha256": "c15e3043625619d54fa0b57dbc4a00adfab9cbbc0a2938ac5f28fe139a2de712",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "403192779..403197778"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "Claude Opus 5.6",
+      "credits": "Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3 / Claude Opus 5.6",
+      "based_on": [
+        2747
+      ],
+      "source": {
+        "pr": 500,
+        "head": "3b31eae13164f94b9f0ff0cce40b265ee5ce81b3",
+        "submitter": "gregbartell"
+      },
+      "id": 2998,
+      "active": true,
+      "file": "solutions/63534/63534.443-8-114.txt"
     }
   ],
   "upstream": {
