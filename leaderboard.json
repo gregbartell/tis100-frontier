@@ -95388,6 +95388,41 @@
       "id": 2999,
       "active": true,
       "file": "solutions/UNKNOWN/UNKNOWN.250-8-58.txt"
+    },
+    {
+      "puzzle": "UNKNOWN",
+      "score": [
+        191,
+        9,
+        122
+      ],
+      "category": "c",
+      "sha256": "03a27c909d898feeac50c16c493667b51a1f42fca3f2faffd147fb81adbc3fbd",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1731178487..1731183486"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 3375,
+        "ran": 6000,
+        "first_failure": 1
+      },
+      "method": "ai",
+      "model": "Claude Opus 5.6",
+      "credits": "Brian142857 / LongingForRest / Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3 / Claude Opus 5.6",
+      "based_on": [
+        834
+      ],
+      "source": {
+        "pr": 502,
+        "head": "759be5e88117582b1c7649435a0760c3310c937b",
+        "submitter": "gregbartell"
+      },
+      "id": 3000,
+      "active": true,
+      "file": "solutions/UNKNOWN/UNKNOWN.191-9-122-c.txt"
     }
   ],
   "upstream": {
