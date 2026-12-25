@@ -103,6 +103,7 @@
 | [📄 282/6/53 LongingForRest](../solutions/UNKNOWN/UNKNOWN.282-6-53-c.txt) |  |  |  |  |  | 762 |
 | [📄 282/7/38 LongingForRest/Brian142857](../solutions/UNKNOWN/UNKNOWN.282-7-38-c.txt) |  |  |  |  |  | 763 |
 | [📄 287/7/37 LongingForRest/Brian142857](../solutions/UNKNOWN/UNKNOWN.287-7-37-c.txt) |  |  |  |  |  | 764 |
+| [📄 297/5/45 LongingForRest / Brian142857 / easone / Astra 6.3 / Claude Opus 5.6](../solutions/UNKNOWN/UNKNOWN.297-5-45-c.txt) | ai | Claude Opus 5.6 | [297/5/46](../solutions/UNKNOWN/UNKNOWN.297-5-46.txt) |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/504) | 3002 |
 | [📄 301/5/40 LongingForRest/Brian142857](../solutions/UNKNOWN/UNKNOWN.301-5-40-c.txt) |  |  |  |  |  | 770 |
 | [📄 303/5/39 LongingForRest/Brian142857](../solutions/UNKNOWN/UNKNOWN.303-5-39-c.txt) |  |  |  |  |  | 772 |
 | [📄 311/**4**/44 Brian142857/LongingForRest](../solutions/UNKNOWN/UNKNOWN.311-4-44-c.txt) |  |  |  |  |  | 777 |

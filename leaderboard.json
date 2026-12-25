@@ -95458,6 +95458,41 @@
       "id": 3001,
       "active": true,
       "file": "solutions/UNKNOWN/UNKNOWN.192-9-121-c.txt"
+    },
+    {
+      "puzzle": "UNKNOWN",
+      "score": [
+        297,
+        5,
+        45
+      ],
+      "category": "c",
+      "sha256": "3ea5726e9e72ecddc150bf285b360d3d503cabed93202f0d03c32d89ffbca52f",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1062588986..1062593985"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 4444,
+        "ran": 6000,
+        "first_failure": 9
+      },
+      "method": "ai",
+      "model": "Claude Opus 5.6",
+      "credits": "LongingForRest / Brian142857 / easone / Astra 6.3 / Claude Opus 5.6",
+      "based_on": [
+        2870
+      ],
+      "source": {
+        "pr": 504,
+        "head": "4c6aab3c0784279b9880e7bf05eb9bd27d8b70b2",
+        "submitter": "gregbartell"
+      },
+      "id": 3002,
+      "active": true,
+      "file": "solutions/UNKNOWN/UNKNOWN.297-5-45-c.txt"
     }
   ],
   "upstream": {
