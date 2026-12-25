@@ -21629,8 +21629,8 @@
         "upstream_score": "263/8/58"
       },
       "id": 751,
-      "active": true,
-      "file": "solutions/UNKNOWN/UNKNOWN.263-8-58.txt"
+      "active": false,
+      "file": "archive/751.txt"
     },
     {
       "puzzle": "UNKNOWN",
@@ -25264,8 +25264,8 @@
         "submitter": "gregbartell"
       },
       "id": 865,
-      "active": true,
-      "file": "solutions/UNKNOWN/UNKNOWN.250-8-59.txt"
+      "active": false,
+      "file": "archive/865.txt"
     },
     {
       "puzzle": "33762",
@@ -95353,6 +95353,41 @@
       "id": 2998,
       "active": true,
       "file": "solutions/63534/63534.443-8-114.txt"
+    },
+    {
+      "puzzle": "UNKNOWN",
+      "score": [
+        250,
+        8,
+        58
+      ],
+      "category": "normal",
+      "sha256": "3fd647153b9b4262bf6dc93764aeee1be8ee4d2eebb4a2a3fd54d00e7718ea6e",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1289477604..1289482603"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "Claude Opus 5.6",
+      "credits": "Brian142857 / LongingForRest / Hersmunch / easone / Astra 6 / Claude Opus 5.6",
+      "based_on": [
+        865
+      ],
+      "source": {
+        "pr": 501,
+        "head": "1dafbb566750c402fbcff6512901f6ca96c21b0e",
+        "submitter": "gregbartell"
+      },
+      "id": 2999,
+      "active": true,
+      "file": "solutions/UNKNOWN/UNKNOWN.250-8-58.txt"
     }
   ],
   "upstream": {
