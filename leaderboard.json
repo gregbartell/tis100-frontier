@@ -24178,8 +24178,8 @@
         "submitter": "gregbartell"
       },
       "id": 834,
-      "active": true,
-      "file": "solutions/UNKNOWN/UNKNOWN.191-9-123.txt",
+      "active": false,
+      "file": "archive/834.txt",
       "based_on": [
         831
       ]
@@ -83108,8 +83108,8 @@
         "submitter": "gregbartell"
       },
       "id": 2660,
-      "active": true,
-      "file": "solutions/UNKNOWN/UNKNOWN.190-9-123-c.txt"
+      "active": false,
+      "file": "archive/2660.txt"
     },
     {
       "puzzle": "31904",
@@ -95806,6 +95806,42 @@
       "id": 3011,
       "active": true,
       "file": "solutions/40196/40196.149-4-16.txt"
+    },
+    {
+      "puzzle": "UNKNOWN",
+      "score": [
+        190,
+        9,
+        123
+      ],
+      "category": "normal",
+      "sha256": "cc984c55d5d51cbde8260b7a87a82761ff8ca781a1c3338233a6d75131b5c983",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1615785258..1615790257"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "Brian142857 / LongingForRest / Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        834,
+        2660
+      ],
+      "source": {
+        "pr": 514,
+        "head": "a1dbc7cb26c6fc7a0a91fdda7f6cfbc6251284e1",
+        "submitter": "gregbartell"
+      },
+      "id": 3012,
+      "active": true,
+      "file": "solutions/UNKNOWN/UNKNOWN.190-9-123.txt"
     }
   ],
   "upstream": {
