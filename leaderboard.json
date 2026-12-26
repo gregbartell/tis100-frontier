@@ -24108,8 +24108,8 @@
         "submitter": "gregbartell"
       },
       "id": 832,
-      "active": true,
-      "file": "solutions/41427/41427.161-11-129.txt",
+      "active": false,
+      "file": "archive/832.txt",
       "based_on": [
         830
       ]
@@ -24143,8 +24143,8 @@
         "submitter": "gregbartell"
       },
       "id": 833,
-      "active": true,
-      "file": "solutions/41427/41427.158-11-137.txt",
+      "active": false,
+      "file": "archive/833.txt",
       "based_on": [
         832
       ]
@@ -97371,6 +97371,42 @@
       "id": 3055,
       "active": true,
       "file": "solutions/32050/32050.95-11-112.txt"
+    },
+    {
+      "puzzle": "41427",
+      "score": [
+        156,
+        10,
+        125
+      ],
+      "category": "normal",
+      "sha256": "927595ffd3493586b40294301d5dc76c48961ca4be4fe1f5ffc7e26f6f03b181",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "966196946..966201945"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6) / Claude Opus 5.6",
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "based_on": [
+        2605,
+        2620
+      ],
+      "source": {
+        "pr": 558,
+        "head": "b6f78d68dc5553a0d09c03de7af69cf29600138a",
+        "submitter": "gregbartell"
+      },
+      "id": 3056,
+      "active": true,
+      "file": "solutions/41427/41427.156-10-125.txt"
     }
   ],
   "upstream": {
