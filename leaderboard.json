@@ -98798,8 +98798,8 @@
         "submitter": "gregbartell"
       },
       "id": 3095,
-      "active": true,
-      "file": "solutions/60099/60099.142-9-97.txt"
+      "active": false,
+      "file": "archive/3095.txt"
     },
     {
       "puzzle": "UNKNOWN",
@@ -100286,6 +100286,41 @@
       "id": 3137,
       "active": true,
       "file": "solutions/62711/62711.239-9-126.txt"
+    },
+    {
+      "puzzle": "60099",
+      "score": [
+        142,
+        9,
+        86
+      ],
+      "category": "normal",
+      "sha256": "17b29cd9fb65f10b77dfb35a623926acda1f9f8bd801862ae38854e383495857",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1367499444..1367504443"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "Claude Fable 5.2",
+      "credits": "Astra 6.3 / Claude Fable 5.2",
+      "based_on": [
+        3095
+      ],
+      "source": {
+        "pr": 640,
+        "head": "ee64ac3a6383411adbd7cebd2205f4189b4fecf7",
+        "submitter": "gregbartell"
+      },
+      "id": 3138,
+      "active": true,
+      "file": "solutions/60099/60099.142-9-86.txt"
     }
   ],
   "upstream": {
