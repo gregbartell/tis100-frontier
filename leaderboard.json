@@ -98728,8 +98728,43 @@
         "submitter": "gregbartell"
       },
       "id": 3093,
+      "active": false,
+      "file": "archive/3093.txt"
+    },
+    {
+      "puzzle": "UNKNOWN",
+      "score": [
+        189,
+        9,
+        126
+      ],
+      "category": "normal",
+      "sha256": "b3b69f7411072eb2af0790684404515b85be4fc3eceab418a3493b8f148015de",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "882301815..882306814"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "Brian142857 / LongingForRest / Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        3042
+      ],
+      "source": {
+        "pr": 596,
+        "head": "5630dcb977a4447c4806e8f4dd9c91abdf22ef25",
+        "submitter": "gregbartell"
+      },
+      "id": 3094,
       "active": true,
-      "file": "solutions/UNKNOWN/UNKNOWN.189-9-129.txt"
+      "file": "solutions/UNKNOWN/UNKNOWN.189-9-126.txt"
     }
   ],
   "upstream": {
