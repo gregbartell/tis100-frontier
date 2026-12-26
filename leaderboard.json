@@ -98407,8 +98407,8 @@
         "submitter": "gregbartell"
       },
       "id": 3084,
-      "active": true,
-      "file": "solutions/53897/53897.1104-11-149.txt"
+      "active": false,
+      "file": "archive/3084.txt"
     },
     {
       "puzzle": "70601",
@@ -100108,8 +100108,8 @@
         "submitter": "gregbartell"
       },
       "id": 3132,
-      "active": true,
-      "file": "solutions/53897/53897.1089-11-150.txt"
+      "active": false,
+      "file": "archive/3132.txt"
     },
     {
       "puzzle": "53897",
@@ -100215,6 +100215,41 @@
       "id": 3135,
       "active": true,
       "file": "solutions/62711/62711.240-9-122.txt"
+    },
+    {
+      "puzzle": "53897",
+      "score": [
+        1089,
+        11,
+        149
+      ],
+      "category": "normal",
+      "sha256": "9bcc3931410e69d0e38195ce22350f0b42bd451e950740ee25c434b68a252867",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1245675573..1245680572"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        3112
+      ],
+      "source": {
+        "pr": 638,
+        "head": "e88115c0e59d4144832064f7b20de9833984db59",
+        "submitter": "gregbartell"
+      },
+      "id": 3136,
+      "active": true,
+      "file": "solutions/53897/53897.1089-11-149.txt"
     }
   ],
   "upstream": {
