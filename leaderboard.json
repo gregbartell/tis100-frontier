@@ -80917,8 +80917,8 @@
         "submitter": "gregbartell"
       },
       "id": 2599,
-      "active": true,
-      "file": "solutions/61212/61212.755-9-133-c.txt"
+      "active": false,
+      "file": "archive/2599.txt"
     },
     {
       "puzzle": "61212",
@@ -82564,8 +82564,8 @@
         "submitter": "gregbartell"
       },
       "id": 2645,
-      "active": true,
-      "file": "solutions/61212/61212.765-9-133.txt"
+      "active": false,
+      "file": "archive/2645.txt"
     },
     {
       "puzzle": "61212",
@@ -96476,6 +96476,43 @@
       "id": 3030,
       "active": true,
       "file": "solutions/32050/32050.97-11-127.txt"
+    },
+    {
+      "puzzle": "61212",
+      "score": [
+        753,
+        9,
+        133
+      ],
+      "category": "normal",
+      "sha256": "7568341801bbb7818da6f0c709dc529d5fbc2d4427582e44cdc51e8d478514d7",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1549936836..1549941835"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "LongingForRest / Hersmunch / bramh / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        3014,
+        2587,
+        2646
+      ],
+      "source": {
+        "pr": 533,
+        "head": "0df5f95b9e2f13b02ecc8df28d68e861b4ca0181",
+        "submitter": "gregbartell"
+      },
+      "id": 3031,
+      "active": true,
+      "file": "solutions/61212/61212.753-9-133.txt"
     }
   ],
   "upstream": {
