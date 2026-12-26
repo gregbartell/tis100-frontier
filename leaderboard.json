@@ -81953,8 +81953,8 @@
         "submitter": "gregbartell"
       },
       "id": 2628,
-      "active": true,
-      "file": "solutions/62711/62711.252-9-115.txt"
+      "active": false,
+      "file": "archive/2628.txt"
     },
     {
       "puzzle": "62711",
@@ -81988,8 +81988,8 @@
         "submitter": "gregbartell"
       },
       "id": 2629,
-      "active": true,
-      "file": "solutions/62711/62711.253-9-114.txt"
+      "active": false,
+      "file": "archive/2629.txt"
     },
     {
       "puzzle": "22280",
@@ -83001,8 +83001,8 @@
         "submitter": "gregbartell"
       },
       "id": 2657,
-      "active": true,
-      "file": "solutions/62711/62711.248-9-118-c.txt"
+      "active": false,
+      "file": "archive/2657.txt"
     },
     {
       "puzzle": "40196",
@@ -99151,8 +99151,8 @@
         "submitter": "gregbartell"
       },
       "id": 3105,
-      "active": true,
-      "file": "solutions/62711/62711.244-9-125.txt"
+      "active": false,
+      "file": "archive/3105.txt"
     },
     {
       "puzzle": "21340",
@@ -99504,8 +99504,8 @@
         "submitter": "gregbartell"
       },
       "id": 3115,
-      "active": true,
-      "file": "solutions/62711/62711.251-9-124.txt"
+      "active": false,
+      "file": "archive/3115.txt"
     },
     {
       "puzzle": "62711",
@@ -99540,8 +99540,8 @@
         "submitter": "gregbartell"
       },
       "id": 3116,
-      "active": true,
-      "file": "solutions/62711/62711.247-9-120-c.txt"
+      "active": false,
+      "file": "archive/3116.txt"
     },
     {
       "puzzle": "62711",
@@ -99576,8 +99576,8 @@
         "submitter": "gregbartell"
       },
       "id": 3117,
-      "active": true,
-      "file": "solutions/62711/62711.243-9-125-c.txt"
+      "active": false,
+      "file": "archive/3117.txt"
     },
     {
       "puzzle": "62711",
@@ -99612,8 +99612,8 @@
         "submitter": "gregbartell"
       },
       "id": 3118,
-      "active": true,
-      "file": "solutions/62711/62711.242-9-127-c.txt"
+      "active": false,
+      "file": "archive/3118.txt"
     },
     {
       "puzzle": "70601",
@@ -100003,8 +100003,43 @@
         "submitter": "gregbartell"
       },
       "id": 3129,
+      "active": false,
+      "file": "archive/3129.txt"
+    },
+    {
+      "puzzle": "62711",
+      "score": [
+        242,
+        9,
+        113
+      ],
+      "category": "normal",
+      "sha256": "d4d32f10d5b7a6ddbf00273809ca4cf4913b793fd8152bbbaa44816589e30f0f",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1189503987..1189508986"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        3105
+      ],
+      "source": {
+        "pr": 632,
+        "head": "de8d74b3aa0fd891b886cf1ec77537ebfea2d168",
+        "submitter": "gregbartell"
+      },
+      "id": 3130,
       "active": true,
-      "file": "solutions/62711/62711.243-9-129.txt"
+      "file": "solutions/62711/62711.242-9-113.txt"
     }
   ],
   "upstream": {
