@@ -101373,6 +101373,41 @@
       "id": 3168,
       "active": true,
       "file": "solutions/41427/41427.134-9-96-c.txt"
+    },
+    {
+      "puzzle": "41427",
+      "score": [
+        135,
+        9,
+        95
+      ],
+      "category": "c",
+      "sha256": "2333e812a91913ab63f93661cee44e84169c1f1474aa3bf6e3ae8b3e676b3664",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "260840261..260845260"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 2058,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "method": "ai",
+      "model": "Claude Opus 5.6",
+      "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6) / Claude Opus 5.6",
+      "based_on": [
+        3139
+      ],
+      "source": {
+        "pr": 671,
+        "head": "d5c92d0f152baeeb9216758f66599cfa912f47ad",
+        "submitter": "gregbartell"
+      },
+      "id": 3169,
+      "active": true,
+      "file": "solutions/41427/41427.135-9-95-c.txt"
     }
   ],
   "upstream": {
