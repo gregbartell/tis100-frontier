@@ -97016,6 +97016,44 @@
       "id": 3045,
       "active": true,
       "file": "solutions/32050/32050.97-11-120.txt"
+    },
+    {
+      "puzzle": "43786",
+      "score": [
+        184,
+        9,
+        114
+      ],
+      "category": "c",
+      "sha256": "b7a323cabee28c6af217d197b5b1ff3fe5ffc1422ef25cd60fb791dfbcd6540b",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "389344475..389349474"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 4235,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "credits": "PocketLint2012 / Hersmunch / easone / Astra 6.2 / cdxy_ / OpenAI Codex (GPT-6) / Claude Fable 5.2 / Astra 6.3",
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "ancestry": "Uses the first-zero schedule in the Signal Multiplier study in tis100-research.",
+      "based_on": [
+        871,
+        811,
+        361
+      ],
+      "source": {
+        "pr": 548,
+        "head": "66986d158dc909517b105cc60330c7b563eb7950",
+        "submitter": "gregbartell"
+      },
+      "id": 3046,
+      "active": true,
+      "file": "solutions/43786/43786.184-9-114-c.txt"
     }
   ],
   "upstream": {
