@@ -97334,8 +97334,8 @@
         "submitter": "gregbartell"
       },
       "id": 3054,
-      "active": true,
-      "file": "solutions/70601/70601.1157-9-101.txt"
+      "active": false,
+      "file": "archive/3054.txt"
     },
     {
       "puzzle": "32050",
@@ -99861,8 +99861,8 @@
         "submitter": "gregbartell"
       },
       "id": 3125,
-      "active": true,
-      "file": "solutions/70601/70601.1152-9-102.txt"
+      "active": false,
+      "file": "archive/3125.txt"
     },
     {
       "puzzle": "41427",
@@ -103361,8 +103361,8 @@
         "submitter": "gregbartell"
       },
       "id": 3224,
-      "active": true,
-      "file": "solutions/70601/70601.1148-9-103.txt"
+      "active": false,
+      "file": "archive/3224.txt"
     },
     {
       "puzzle": "UNKNOWN",
@@ -104142,8 +104142,8 @@
         "submitter": "gregbartell"
       },
       "id": 3246,
-      "active": true,
-      "file": "solutions/70601/70601.1149-9-102-c.txt"
+      "active": false,
+      "file": "archive/3246.txt"
     },
     {
       "puzzle": "70601",
@@ -104710,6 +104710,41 @@
       "id": 3262,
       "active": true,
       "file": "solutions/70601/70601.1147-12-130-c.txt"
+    },
+    {
+      "puzzle": "70601",
+      "score": [
+        1148,
+        9,
+        101
+      ],
+      "category": "normal",
+      "sha256": "77f67313c752c19378a14b21b04aa07c74a5133ed4e5e021d6be64086fb9b1b3",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "934858069..934863068"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "LongingForRest / easone / Astra-6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6.3",
+      "based_on": [
+        3224
+      ],
+      "source": {
+        "pr": 765,
+        "head": "34563e8a1c949bc090e94c4a3f0eeef8976c3878",
+        "submitter": "gregbartell"
+      },
+      "id": 3263,
+      "active": true,
+      "file": "solutions/70601/70601.1148-9-101.txt"
     }
   ],
   "upstream": {
