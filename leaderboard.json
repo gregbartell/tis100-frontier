@@ -11889,8 +11889,8 @@
         "upstream_score": "1221/3/9"
       },
       "id": 413,
-      "active": true,
-      "file": "solutions/51781/51781.1221-3-9.txt"
+      "active": false,
+      "file": "archive/413.txt"
     },
     {
       "puzzle": "51781",
@@ -103463,6 +103463,39 @@
       "id": 3227,
       "active": true,
       "file": "solutions/51781/51781.2285-2-9.txt"
+    },
+    {
+      "puzzle": "51781",
+      "score": [
+        1191,
+        3,
+        9
+      ],
+      "category": "normal",
+      "sha256": "195ee11215833b98f47ed2a66143db25da2357e4b001423b611de99c4a70056a",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 0,
+        "ran": 0,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "rhinospray / mlehmk / Astra 6.3",
+      "based_on": [
+        413,
+        425
+      ],
+      "source": {
+        "pr": 730,
+        "head": "d27285f897b75939f148e796992d824695e85bde",
+        "submitter": "gregbartell"
+      },
+      "id": 3228,
+      "active": true,
+      "file": "solutions/51781/51781.1191-3-9.txt"
     }
   ],
   "upstream": {
