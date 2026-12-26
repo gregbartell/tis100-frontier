@@ -100424,8 +100424,8 @@
         "submitter": "gregbartell"
       },
       "id": 3141,
-      "active": true,
-      "file": "solutions/62711/62711.241-9-120.txt"
+      "active": false,
+      "file": "archive/3141.txt"
     },
     {
       "puzzle": "62711",
@@ -100459,8 +100459,8 @@
         "submitter": "gregbartell"
       },
       "id": 3142,
-      "active": true,
-      "file": "solutions/62711/62711.239-9-121.txt"
+      "active": false,
+      "file": "archive/3142.txt"
     },
     {
       "puzzle": "62711",
@@ -101796,6 +101796,41 @@
       "id": 3180,
       "active": true,
       "file": "solutions/42656/42656.166-9-64.txt"
+    },
+    {
+      "puzzle": "62711",
+      "score": [
+        238,
+        9,
+        120
+      ],
+      "category": "normal",
+      "sha256": "64ce91729a356c9d1a1b3c579d51968b0b134711c94bda649a940822b49a9485",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1162751848..1162756847"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        3146
+      ],
+      "source": {
+        "pr": 683,
+        "head": "57a809d311abf6678f763fa33c5ffba55ddee319",
+        "submitter": "gregbartell"
+      },
+      "id": 3181,
+      "active": true,
+      "file": "solutions/62711/62711.238-9-120.txt"
     }
   ],
   "upstream": {
