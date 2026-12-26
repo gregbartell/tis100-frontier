@@ -8669,8 +8669,8 @@
         "upstream_score": "159/9/55/h"
       },
       "id": 299,
-      "active": true,
-      "file": "solutions/42656/42656.159-9-55-h.txt"
+      "active": false,
+      "file": "archive/299.txt"
     },
     {
       "puzzle": "42656",
@@ -101726,6 +101726,41 @@
       "id": 3178,
       "active": true,
       "file": "solutions/40196/40196.136-4-20.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        159,
+        9,
+        49
+      ],
+      "category": "c",
+      "sha256": "e933b4bdaa87ae472e9335afd9ac0d928e97c441211e175105577aef0f426003",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2081649408..2081654407"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 4109,
+        "ran": 6000,
+        "first_failure": 7
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        3120
+      ],
+      "source": {
+        "pr": 681,
+        "head": "7ca283a98e1c5bf6443d951bf0345931aa5870e1",
+        "submitter": "gregbartell"
+      },
+      "id": 3179,
+      "active": true,
+      "file": "solutions/42656/42656.159-9-49-c.txt"
     }
   ],
   "upstream": {
