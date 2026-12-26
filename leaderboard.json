@@ -100914,8 +100914,8 @@
         "submitter": "gregbartell"
       },
       "id": 3155,
-      "active": true,
-      "file": "solutions/61212/61212.638-9-110.txt"
+      "active": false,
+      "file": "archive/3155.txt"
     },
     {
       "puzzle": "61212",
@@ -100949,8 +100949,8 @@
         "submitter": "gregbartell"
       },
       "id": 3156,
-      "active": true,
-      "file": "solutions/61212/61212.635-9-111.txt"
+      "active": false,
+      "file": "archive/3156.txt"
     },
     {
       "puzzle": "70601",
@@ -101021,6 +101021,41 @@
       "id": 3158,
       "active": true,
       "file": "solutions/63534/63534.414-9-128.txt"
+    },
+    {
+      "puzzle": "61212",
+      "score": [
+        630,
+        9,
+        108
+      ],
+      "category": "normal",
+      "sha256": "ab165e17e1b2b8e8d5b11575bf13a4edf2f486f1c104c0e99bb5676c24cb9f24",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "883355975..883360974"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "chrjen / LongingForRest / Astra 6.3 / Sol 6.1 / easone",
+      "based_on": [
+        3156
+      ],
+      "source": {
+        "pr": 661,
+        "head": "8cb0313fd2a0367478bc02ab1ede3d112d088d03",
+        "submitter": "gregbartell"
+      },
+      "id": 3159,
+      "active": true,
+      "file": "solutions/61212/61212.630-9-108.txt"
     }
   ],
   "upstream": {
