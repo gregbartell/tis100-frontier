@@ -71,7 +71,8 @@
 | [📄 540/**4**/27 Hersmunch](../solutions/UNKNOWN/UNKNOWN.540-4-27.txt) |  |  |  |  |  | 803 |
 | [📄 600/6/26 LongingForRest](../solutions/UNKNOWN/UNKNOWN.600-6-26.txt) |  |  |  |  |  | 805 |
 | [📄 624/**4**/26 Brian142857](../solutions/UNKNOWN/UNKNOWN.624-4-26.txt) |  |  |  |  |  | 806 |
-| [📄 649/**4**/**25** Hersmunch](../solutions/UNKNOWN/UNKNOWN.649-4-25.txt) |  |  |  |  |  | 807 |
+| [📄 649/**4**/25 Hersmunch](../solutions/UNKNOWN/UNKNOWN.649-4-25.txt) |  |  |  |  |  | 807 |
+| [📄 742/5/**24** LongingForRest / easone / Astra 6.3](../solutions/UNKNOWN/UNKNOWN.742-5-24.txt) | ai | gpt-6.3-astra | [536/5/24](../solutions/UNKNOWN/UNKNOWN.536-5-24-c.txt)<br>[600/6/26](../solutions/UNKNOWN/UNKNOWN.600-6-26.txt)<br>[794/4/24](../solutions/UNKNOWN/UNKNOWN.794-4-24-c.txt) |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/845) | 3343 |
 
 ## Cheat (/c)
 
