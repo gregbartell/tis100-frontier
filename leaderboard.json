@@ -101371,8 +101371,8 @@
         "submitter": "gregbartell"
       },
       "id": 3168,
-      "active": true,
-      "file": "solutions/41427/41427.134-9-96-c.txt"
+      "active": false,
+      "file": "archive/3168.txt"
     },
     {
       "puzzle": "41427",
@@ -101406,8 +101406,8 @@
         "submitter": "gregbartell"
       },
       "id": 3169,
-      "active": true,
-      "file": "solutions/41427/41427.135-9-95-c.txt"
+      "active": false,
+      "file": "archive/3169.txt"
     },
     {
       "puzzle": "61212",
@@ -101974,6 +101974,41 @@
       "id": 3185,
       "active": true,
       "file": "solutions/63534/63534.413-9-128-c.txt"
+    },
+    {
+      "puzzle": "41427",
+      "score": [
+        132,
+        9,
+        95
+      ],
+      "category": "c",
+      "sha256": "149824bfbedde9fd013c21f7d5393f9d5c5c476ec3fa35849b78614272b2214e",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1522355959..1522360958"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 2056,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "method": "ai",
+      "model": "Claude Opus 5.6",
+      "credits": "LowLevel- / LongingForRest / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6) / Claude Opus 5.6",
+      "based_on": [
+        3166
+      ],
+      "source": {
+        "pr": 688,
+        "head": "ee59ff52a7c3dc0962485fd7e54bc9e2b7eb72a4",
+        "submitter": "gregbartell"
+      },
+      "id": 3186,
+      "active": true,
+      "file": "solutions/41427/41427.132-9-95-c.txt"
     }
   ],
   "upstream": {
