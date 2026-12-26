@@ -8379,8 +8379,8 @@
         "upstream_score": "576/4/22/c"
       },
       "id": 289,
-      "active": true,
-      "file": "solutions/41427/41427.576-4-22-c.txt"
+      "active": false,
+      "file": "archive/289.txt"
     },
     {
       "puzzle": "41427",
@@ -8408,8 +8408,8 @@
         "upstream_score": "577/4/22"
       },
       "id": 290,
-      "active": true,
-      "file": "solutions/41427/41427.577-4-22.txt"
+      "active": false,
+      "file": "archive/290.txt"
     },
     {
       "puzzle": "41427",
@@ -8437,8 +8437,8 @@
         "upstream_score": "642/4/21"
       },
       "id": 291,
-      "active": true,
-      "file": "solutions/41427/41427.642-4-21.txt"
+      "active": false,
+      "file": "archive/291.txt"
     },
     {
       "puzzle": "41427",
@@ -8466,8 +8466,8 @@
         "upstream_score": "653/4/20"
       },
       "id": 292,
-      "active": true,
-      "file": "solutions/41427/41427.653-4-20.txt"
+      "active": false,
+      "file": "archive/292.txt"
     },
     {
       "puzzle": "41427",
@@ -107606,6 +107606,38 @@
       "id": 3343,
       "active": true,
       "file": "solutions/UNKNOWN/UNKNOWN.742-5-24.txt"
+    },
+    {
+      "puzzle": "41427",
+      "score": [
+        513,
+        4,
+        20
+      ],
+      "category": "normal",
+      "sha256": "3fe4412e554b6050f71e8e833fc984723f5826b36ca33de37f53da77990cf6a3",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "813052105..813057104"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "Astra 6.3",
+      "source": {
+        "pr": 846,
+        "head": "e48c31ae834442da9cfac9af84bd0230dcc43566",
+        "submitter": "gregbartell"
+      },
+      "id": 3344,
+      "active": true,
+      "file": "solutions/41427/41427.513-4-20.txt"
     }
   ],
   "upstream": {
