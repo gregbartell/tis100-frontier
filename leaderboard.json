@@ -23512,8 +23512,8 @@
         "submitter": "gregbartell"
       },
       "id": 815,
-      "active": true,
-      "file": "solutions/UNKNOWN/UNKNOWN.200-9-121.txt",
+      "active": false,
+      "file": "archive/815.txt",
       "based_on": [
         732
       ]
@@ -24073,8 +24073,8 @@
         "submitter": "gregbartell"
       },
       "id": 831,
-      "active": true,
-      "file": "solutions/UNKNOWN/UNKNOWN.192-9-122.txt",
+      "active": false,
+      "file": "archive/831.txt",
       "based_on": [
         815
       ]
@@ -95840,8 +95840,8 @@
         "submitter": "gregbartell"
       },
       "id": 3012,
-      "active": true,
-      "file": "solutions/UNKNOWN/UNKNOWN.190-9-123.txt"
+      "active": false,
+      "file": "archive/3012.txt"
     },
     {
       "puzzle": "32050",
@@ -98763,8 +98763,8 @@
         "submitter": "gregbartell"
       },
       "id": 3094,
-      "active": true,
-      "file": "solutions/UNKNOWN/UNKNOWN.189-9-126.txt"
+      "active": false,
+      "file": "archive/3094.txt"
     },
     {
       "puzzle": "60099",
@@ -98800,6 +98800,41 @@
       "id": 3095,
       "active": true,
       "file": "solutions/60099/60099.142-9-97.txt"
+    },
+    {
+      "puzzle": "UNKNOWN",
+      "score": [
+        189,
+        9,
+        121
+      ],
+      "category": "normal",
+      "sha256": "b08b5a9ccc5608a10ae4a67d0599be430ad0fdaf8053a27d3434694361da5cb2",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "470955556..470960555"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "Brian142857 / LongingForRest / Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3",
+      "based_on": [
+        3042
+      ],
+      "source": {
+        "pr": 598,
+        "head": "a1696e8296e51e5e7c5c0381716e9c16a7733776",
+        "submitter": "gregbartell"
+      },
+      "id": 3096,
+      "active": true,
+      "file": "solutions/UNKNOWN/UNKNOWN.189-9-121.txt"
     }
   ],
   "upstream": {
