@@ -22,7 +22,7 @@
 | [IMAGE TEST PATTERN 1](puzzles/50370.md) |  |  |  |
 | [IMAGE TEST PATTERN 2](puzzles/51781.md) |  |  |  |
 | [EXPOSURE MASK VIEWER](puzzles/52544.md) | [📄 **501**/10/91 LongingForRest / biggiemac42 / Astra 6.3](solutions/52544/52544.501-10-91-c.txt) | [📄 553/**4**/44 LongingForRest](solutions/52544/52544.553-4-44-c.txt) | [📄 511/7/**42** biggiemac42/LongingForRest/Hersmunch](solutions/52544/52544.511-7-42-c.txt) |
-| [HISTOGRAM VIEWER](puzzles/53897.md) | [📄 **1091**/11/148 PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy\_ / OpenAI Codex (GPT-6)](solutions/53897/53897.1091-11-148-c.txt) | [📄 1416/**7**/78 easone / 12345ieee / Astra 6.3](solutions/53897/53897.1416-7-78-c.txt) | [📄 1416/7/**78** easone / 12345ieee / Astra 6.3](solutions/53897/53897.1416-7-78-c.txt) |
+| [HISTOGRAM VIEWER](puzzles/53897.md) | [📄 **1084**/11/150 PocketLint2012 / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy\_ / OpenAI Codex (GPT-6)](solutions/53897/53897.1084-11-150-c.txt) | [📄 1416/**7**/78 easone / 12345ieee / Astra 6.3](solutions/53897/53897.1416-7-78-c.txt) | [📄 1416/7/**78** easone / 12345ieee / Astra 6.3](solutions/53897/53897.1416-7-78-c.txt) |
 | [SIGNAL WINDOW FILTER](puzzles/60099.md) |  |  |  |
 | [SIGNAL DIVIDER](puzzles/61212.md) |  |  |  |
 | [SEQUENCE INDEXER](puzzles/62711.md) | [📄 **230**/9/107 trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy\_ / OpenAI Codex (GPT-6)](solutions/62711/62711.230-9-107-c.txt) | [📄 604/**6**/57 easone](solutions/62711/62711.604-6-57-c.txt) | [📄 604/6/**57** easone](solutions/62711/62711.604-6-57-c.txt) |
