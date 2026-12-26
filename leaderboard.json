@@ -101794,8 +101794,8 @@
         "submitter": "gregbartell"
       },
       "id": 3180,
-      "active": true,
-      "file": "solutions/42656/42656.166-9-64.txt"
+      "active": false,
+      "file": "archive/3180.txt"
     },
     {
       "puzzle": "62711",
@@ -102290,8 +102290,8 @@
         "submitter": "gregbartell"
       },
       "id": 3194,
-      "active": true,
-      "file": "solutions/42656/42656.163-9-68.txt"
+      "active": false,
+      "file": "archive/3194.txt"
     },
     {
       "puzzle": "42656",
@@ -105507,6 +105507,41 @@
       "id": 3284,
       "active": true,
       "file": "solutions/70601/70601.1160-9-85.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        163,
+        9,
+        64
+      ],
+      "category": "normal",
+      "sha256": "291722ff187aedeeb87ebd2a8a5e1f3dff3a5af3139a2347492a8d17b2eeaf58",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1967744598..1967749597"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "Hersmunch / LongingForRest / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        3194
+      ],
+      "source": {
+        "pr": 787,
+        "head": "484778fd51d6081a735ded00605a106bbc357d9e",
+        "submitter": "gregbartell"
+      },
+      "id": 3285,
+      "active": true,
+      "file": "solutions/42656/42656.163-9-64.txt"
     }
   ],
   "upstream": {
