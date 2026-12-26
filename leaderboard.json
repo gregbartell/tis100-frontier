@@ -102646,8 +102646,8 @@
         "submitter": "gregbartell"
       },
       "id": 3204,
-      "active": true,
-      "file": "solutions/70601/70601.1159-9-88.txt"
+      "active": false,
+      "file": "archive/3204.txt"
     },
     {
       "puzzle": "UNKNOWN",
@@ -104178,8 +104178,8 @@
         "submitter": "gregbartell"
       },
       "id": 3247,
-      "active": true,
-      "file": "solutions/70601/70601.1159-9-87-c.txt"
+      "active": false,
+      "file": "archive/3247.txt"
     },
     {
       "puzzle": "UNKNOWN",
@@ -105437,6 +105437,41 @@
       "id": 3282,
       "active": true,
       "file": "solutions/62711/62711.274-8-104.txt"
+    },
+    {
+      "puzzle": "70601",
+      "score": [
+        1159,
+        9,
+        87
+      ],
+      "category": "normal",
+      "sha256": "2b620c1d8f45a08638cd897729e94fd944233538a6c73d03de0bc7f1b691bcc5",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "75547089..75552088"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "LongingForRest / easone / Hersmunch / Astra-6.2 / cdxy_ / OpenAI Codex (GPT-6) / Astra 6.3",
+      "based_on": [
+        3204
+      ],
+      "source": {
+        "pr": 785,
+        "head": "5e18965c7d5de376fd3937a3db1cfd85dc816c7d",
+        "submitter": "gregbartell"
+      },
+      "id": 3283,
+      "active": true,
+      "file": "solutions/70601/70601.1159-9-87.txt"
     }
   ],
   "upstream": {
