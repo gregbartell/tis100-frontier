@@ -6,8 +6,7 @@
 
 | Cycles / nodes / instructions and credits | Method | Model | Based on | Ancestry | Submitted by | ID |
 |---|---|---|---|---|---|---|
-| [📄 **189**/9/115 Brian142857 / LongingForRest / Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3](../solutions/UNKNOWN/UNKNOWN.189-9-115.txt) | ai | gpt-6.3-astra | [189/9/120](../archive/3109.txt) |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/709) | 3207 |
-| [📄 190/9/114 Brian142857 / LongingForRest / Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3](../solutions/UNKNOWN/UNKNOWN.190-9-114.txt) | ai | gpt-6.3-astra | [189/9/120](../archive/3109.txt) |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/708) | 3206 |
+| [📄 **187**/9/113 Brian142857 / LongingForRest / Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3](../solutions/UNKNOWN/UNKNOWN.187-9-113.txt) | ai | gpt-6.3-astra | [189/9/120](../archive/3109.txt) |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/727) | 3225 |
 | [📄 191/9/112 Brian142857 / LongingForRest / Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3](../solutions/UNKNOWN/UNKNOWN.191-9-112.txt) | ai | gpt-6.3-astra | [189/9/120](../archive/3109.txt) |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/707) | 3205 |
 | [📄 192/9/110 Brian142857 / LongingForRest / Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3](../solutions/UNKNOWN/UNKNOWN.192-9-110.txt) | ai | gpt-6.3-astra | [189/9/120](../archive/3109.txt) |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/674) | 3172 |
 | [📄 214/9/86 Brian142857 / LongingForRest / Hersmunch / Sol-6.1 / Claude Opus 5.6](../solutions/UNKNOWN/UNKNOWN.214-9-86.txt) | ai | Claude Opus 5.6 | [215/9/84](../solutions/UNKNOWN/UNKNOWN.215-9-84.txt) |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/496) | 2994 |
@@ -77,8 +76,7 @@
 
 | Cycles / nodes / instructions and credits | Method | Model | Based on | Ancestry | Submitted by | ID |
 |---|---|---|---|---|---|---|
-| [📄 **187**/9/122 Brian142857 / LongingForRest / Hersmunch / Sol-6.1 / Astra 6.2 / Astra 6.3](../solutions/UNKNOWN/UNKNOWN.187-9-122-c.txt) | ai | gpt-6.3-astra | [189/9/133](../archive/3042.txt) |  | [gregbartell](https://github.com/gregbartell/tis100-frontier/pull/571) | 3069 |
-| [📄 195/9/76 LongingForRest/Brian142857/Hersmunch/Sol-6.1](../solutions/UNKNOWN/UNKNOWN.195-9-76-c.txt) |  |  |  |  |  | 728 |
+| [📄 **195**/9/76 LongingForRest/Brian142857/Hersmunch/Sol-6.1](../solutions/UNKNOWN/UNKNOWN.195-9-76-c.txt) |  |  |  |  |  | 728 |
 | [📄 199/9/74 Brian142857/LongingForRest/Hersmunch](../solutions/UNKNOWN/UNKNOWN.199-9-74-c.txt) |  |  |  |  |  | 729 |
 | [📄 200/9/71 Brian142857/LongingForRest/Hersmunch](../solutions/UNKNOWN/UNKNOWN.200-9-71-c.txt) |  |  |  |  |  | 730 |
 | [📄 202/9/69 Brian142857/LongingForRest/Hersmunch](../solutions/UNKNOWN/UNKNOWN.202-9-69-c.txt) |  |  |  |  |  | 731 |
