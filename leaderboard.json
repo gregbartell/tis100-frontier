@@ -100564,8 +100564,8 @@
         "submitter": "gregbartell"
       },
       "id": 3145,
-      "active": true,
-      "file": "solutions/62711/62711.238-9-121-c.txt"
+      "active": false,
+      "file": "archive/3145.txt"
     },
     {
       "puzzle": "62711",
@@ -101232,6 +101232,42 @@
       "id": 3164,
       "active": true,
       "file": "solutions/62711/62711.234-9-128.txt"
+    },
+    {
+      "puzzle": "62711",
+      "score": [
+        233,
+        9,
+        115
+      ],
+      "category": "c",
+      "sha256": "d10db6838b1e11a4cb33b7629a377412675b8356fd05cb48c2e59052dae6e1dd",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1234551266..1234556265"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 5382,
+        "ran": 6000,
+        "first_failure": 6
+      },
+      "method": "ai",
+      "model": "gpt-6.3-astra",
+      "credits": "trevdak / Hersmunch / Astra 6.2 / Astra 6.3 / cdxy_ / OpenAI Codex (GPT-6)",
+      "based_on": [
+        3146,
+        2628
+      ],
+      "source": {
+        "pr": 667,
+        "head": "e26289037aeda85f21832bc032d2493e5ac3b325",
+        "submitter": "gregbartell"
+      },
+      "id": 3165,
+      "active": true,
+      "file": "solutions/62711/62711.233-9-115-c.txt"
     }
   ],
   "upstream": {
