@@ -6,7 +6,8 @@
     "puzzles": [
       {
         "id": "00150",
-        "name": "SELF-TEST DIAGNOSTIC"
+        "name": "SELF-TEST DIAGNOSTIC",
+        "achievement": "BUSY_LOOP"
       },
       {
         "id": "10981",
@@ -18,7 +19,8 @@
       },
       {
         "id": "21340",
-        "name": "SIGNAL COMPARATOR"
+        "name": "SIGNAL COMPARATOR",
+        "achievement": "UNCONDITIONAL"
       },
       {
         "id": "22280",
@@ -50,7 +52,8 @@
       },
       {
         "id": "42656",
-        "name": "SEQUENCE REVERSER"
+        "name": "SEQUENCE REVERSER",
+        "achievement": "NO_MEMORY"
       },
       {
         "id": "43786",

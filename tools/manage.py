@@ -30,8 +30,10 @@ def reverify(board, puzzle=None):
 def main():
     parser = argparse.ArgumentParser()
     commands = parser.add_subparsers(dest="cmd", required=True)
-    for name in ("render", "reverify", "sync"):
-        commands.add_parser(name)
+    commands.add_parser("render")
+    reverify_parser = commands.add_parser("reverify")
+    reverify_parser.add_argument("--puzzle", choices=PUZZLES)
+    commands.add_parser("sync")
     dq = commands.add_parser("disqualify")
     dq.add_argument("id", type=int)
     dq.add_argument("reason")
@@ -71,8 +73,8 @@ def main():
         seeds.append(args.seed)
         file.write_text(json.dumps(suite, indent=2) + "\n")
         reverify(board, args.puzzle)
-    else:
-        reverify(board)
+    elif args.cmd == "reverify":
+        reverify(board, puzzle=args.puzzle)
     save(board, saves)
 
 

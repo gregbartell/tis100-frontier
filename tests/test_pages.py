@@ -74,3 +74,38 @@ class Pages(unittest.TestCase):
         self.assertIn(f"[{title}](../../puzzles/SPEC79324720.md)", table)
         self.assertLess(table.index("NUMERAL AMALGAMATOR"), table.index(title))
         self.assertIn(f"# SPEC79324720 {title}\n", self.read("puzzles/SPEC79324720.md"))
+
+    def test_achievement_page_includes_archived_verified_achiever(self):
+        from tools.board import refresh
+
+        ordinary = {
+            "id": 1,
+            "active": True,
+            "puzzle": "00150",
+            "category": "normal",
+            "score": [83, 8, 8],
+            "sha256": "ordinary",
+            "credits": "Regular",
+            "file": "solutions/00150/00150.83-8-8.txt",
+            "source": {},
+        }
+        achiever = {
+            "achievement": True,
+            "puzzle": "00150",
+            "category": "h",
+            "score": [155, 7, 61],
+            "sha256": "verified",
+            "credits": "Achiever",
+            "receipt": {"ran": 0},
+            "source": {},
+        }
+        board = {"entries": [ordinary, achiever]}
+        refresh(board)
+        render(board)
+
+        page = self.read("puzzles/00150.md")
+        self.assertIn(r"## Achievement: BUSY\_LOOP", page)
+        self.assertIn(
+            "[📄 155/7/61 Achiever](../solutions/00150/00150.155-7-61-ah.txt) | h |",
+            page,
+        )

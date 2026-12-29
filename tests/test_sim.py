@@ -8,8 +8,22 @@ import tools.sim as sim_mod
 
 
 class Score(unittest.TestCase):
-    def test_achievement_is_not_a_category(self):
-        self.assertEqual(parse_score("155/7/61/ah"), ([155, 7, 61], "h"))
+    def test_parse_score_preserves_achievement_flag_separately(self):
+        self.assertEqual(parse_score("155/7/61/ah"), ([155, 7, 61], "h", True))
+        self.assertEqual(parse_score("207/6/55/a"), ([207, 6, 55], "normal", True))
+
+    def test_measure_records_tracked_achievement_flag(self):
+        file = ROOT / "tests/fixtures/42656.155-7-61-h.txt"
+        for flag, expected in (("ah", True), ("h", False)):
+            with self.subTest(flag=flag), patch("subprocess.run") as run:
+                run.return_value.returncode = 0
+                run.return_value.stdout = (
+                    f"score: 155/7/61/{flag}\n".encode()
+                )
+                run.return_value.stderr = b""
+                result = sim_mod.measure(file, "42656", fixed=True)
+            self.assertEqual(result["category"], "h")
+            self.assertIs(result["achievement"], expected)
 
     def test_verify_file(self):
         from pathlib import Path

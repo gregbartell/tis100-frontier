@@ -27,7 +27,7 @@ def sync(board, saves, repo, work, verify=measure):
             continue
         for p, raw, credits, name, data in changed_rows(git, puzzle_set, old, tree):
             if data is None:
-                score, category = parse_score(raw)
+                score, category, _ = parse_score(raw)
                 entry = dict(
                     puzzle=p, score=score, category=category, sha256=None, receipt=None
                 )

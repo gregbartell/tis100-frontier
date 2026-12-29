@@ -21,9 +21,9 @@ _sandbox_image_ready = False
 
 def parse_score(value):
     cycles, nodes, instructions, *flags = value.split("/")
-    return [int(cycles), int(nodes), int(instructions)], "".join(flags).replace(
-        "a", ""
-    ) or "normal"
+    flags = "".join(flags)
+    category = flags.replace("a", "") or "normal"
+    return [int(cycles), int(nodes), int(instructions)], category, "a" in flags
 
 
 def build():
@@ -214,7 +214,7 @@ def measure(file, puzzle, fixed=False):
     )
     if not match:
         raise RuntimeError("Unexpected simulator response")
-    score, category = parse_score(match[1])
+    score, category, achievement = parse_score(match[1])
     passed, ran = int(match[2] or 0), int(match[3] or 0)
     if ranges and (
         not ran or (not metadata.get("skips_invalid_seeds") and ran != 6000 + len(extra))
@@ -233,10 +233,13 @@ def measure(file, puzzle, fixed=False):
     )
     if spec:
         receipt["spec"] = digest(spec.read_bytes())
-    return dict(
+    entry = dict(
         puzzle=puzzle,
         score=score,
         category=category,
         sha256=digest(file.read_bytes()),
         receipt=receipt,
     )
+    if "achievement" in metadata:
+        entry["achievement"] = achievement
+    return entry

@@ -1,6 +1,6 @@
 import unittest
 
-from tools.board import frontier
+from tools.board import achievement_frontier, frontier
 
 
 def entry(score, category="normal", sha="abc", puzzle="10981"):
@@ -34,6 +34,49 @@ class Board(unittest.TestCase):
         self.assertEqual(frontier([old, program, better]), [better])
         better["disqualified"] = "invalid"
         self.assertEqual(frontier([old, program, better]), [program])
+
+    def test_achievement_frontier_is_independent_of_regular_frontier(self):
+        ordinary = entry([100, 4, 8], puzzle="00150")
+        achiever = entry([120, 5, 9], sha="achiever", puzzle="00150")
+        achiever["achievement"] = True
+        score_only = entry([90, 3, 4], sha=None, puzzle="00150")
+        score_only["achievement"] = True
+        self.assertEqual(frontier([ordinary, achiever]), [ordinary])
+        self.assertEqual(
+            achievement_frontier([ordinary, achiever, score_only], "00150"),
+            [achiever],
+        )
+
+    def test_accepts_achievement_frontier_entry_dominated_by_nonachiever(self):
+        from tools.board import accept
+
+        ordinary = entry([100, 4, 8], puzzle="00150")
+        board = {"entries": [ordinary]}
+        achiever = entry([120, 5, 9], sha="achiever", puzzle="00150")
+        achiever["achievement"] = True
+
+        self.assertEqual(accept(board, [achiever]), [achiever])
+        self.assertFalse(achiever["active"])
+        self.assertEqual(
+            achiever["file"], "solutions/00150/00150.120-5-9-a.txt"
+        )
+        self.assertEqual(achievement_frontier(board["entries"], "00150"), [achiever])
+
+    def test_achievement_and_regular_saves_have_distinct_solution_paths(self):
+        from tools.board import accept
+
+        ordinary = entry([100, 4, 8], puzzle="00150")
+        board = {"entries": []}
+        achiever = entry([100, 4, 8], sha="achiever", puzzle="00150")
+        achiever["achievement"] = True
+
+        self.assertEqual(accept(board, [ordinary, achiever]), [ordinary, achiever])
+        self.assertEqual(
+            ordinary["file"], "solutions/00150/00150.100-4-8.txt"
+        )
+        self.assertEqual(
+            achiever["file"], "solutions/00150/00150.100-4-8-a.txt"
+        )
 
     def test_polyglot_and_restoration(self):
         from tools.board import accept, refresh

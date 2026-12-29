@@ -68,16 +68,39 @@ def frontier(entries):
     return active
 
 
+def achievement_frontier(entries, puzzle):
+    return frontier(
+        e
+        for e in entries
+        if e["puzzle"] == puzzle
+        and e.get("achievement") is True
+        and e.get("sha256") is not None
+    )
+
+
 def refresh(board):
     active = {id(e) for e in frontier(board["entries"])}
+    achievements = {
+        e["puzzle"]
+        for e in board["entries"]
+        if e.get("achievement") is True and e.get("sha256") is not None
+    }
+    achievement_active = {
+        id(e)
+        for puzzle in achievements
+        for e in achievement_frontier(board["entries"], puzzle)
+    }
     for i, e in enumerate(board["entries"], 1):
         e["id"] = i
         e["active"] = id(e) in active
         if not e["sha256"]:
             e["file"] = None
-        elif e["active"]:
+        elif e["active"] or id(e) in achievement_active:
             p = e["puzzle"]
-            suffix = "" if e["category"] == "normal" else "-" + e["category"]
+            flags = ("a" if e.get("achievement") else "") + (
+                "" if e["category"] == "normal" else e["category"]
+            )
+            suffix = f"-{flags}" if flags else ""
             score = "-".join(map(str, e["score"]))
             e["file"] = f"solutions/{p}/{p}.{score}{suffix}.txt"
         else:
@@ -88,7 +111,15 @@ def accept(board, candidates):
     entries = board["entries"]
     banned = {(e["puzzle"], e["sha256"]) for e in entries if "disqualified" in e}
     eligible = [e for e in candidates if (e["puzzle"], e["sha256"]) not in banned]
-    winners = {id(e) for e in frontier(entries + eligible)}
+    all_entries = entries + eligible
+    winners = {id(e) for e in frontier(all_entries)}
+    achievement_puzzles = {
+        e["puzzle"]
+        for e in eligible
+        if e.get("achievement") is True and e.get("sha256") is not None
+    }
+    for puzzle in achievement_puzzles:
+        winners.update(id(e) for e in achievement_frontier(all_entries, puzzle))
     accepted = [e for e in eligible if id(e) in winners]
     entries.extend(accepted)
     refresh(board)

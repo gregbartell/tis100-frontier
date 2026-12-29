@@ -14,7 +14,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1046728398..1046733397"
+          "575698579..575703578"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -28,7 +28,8 @@
       },
       "id": 1,
       "active": true,
-      "file": "solutions/00150/00150.83-8-8.txt"
+      "file": "solutions/00150/00150.83-8-8.txt",
+      "achievement": false
     },
     {
       "puzzle": "10981",
@@ -565,7 +566,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "391076165..391081164"
+          "2144023377..2144028376"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -579,7 +580,8 @@
       },
       "id": 20,
       "active": false,
-      "file": "archive/20.txt"
+      "file": "archive/20.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -594,7 +596,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "898027095..898032094"
+          "1955908554..1955913553"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -608,7 +610,8 @@
       },
       "id": 21,
       "active": false,
-      "file": "archive/21.txt"
+      "file": "archive/21.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -623,7 +626,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1737596371..1737601370"
+          "794482628..794487627"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -637,7 +640,8 @@
       },
       "id": 22,
       "active": true,
-      "file": "solutions/21340/21340.188-6-85.txt"
+      "file": "solutions/21340/21340.188-6-85.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -652,7 +656,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1665694764..1665699763"
+          "172147067..172152066"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -666,7 +670,8 @@
       },
       "id": 23,
       "active": false,
-      "file": "archive/23.txt"
+      "file": "archive/23.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -681,10 +686,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1151118848..1151123847"
+          "32605854..32610853"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 3824,
+        "passed": 3789,
         "ran": 6000,
         "first_failure": 1
       },
@@ -695,7 +700,8 @@
       },
       "id": 24,
       "active": true,
-      "file": "solutions/21340/21340.192-7-55-c.txt"
+      "file": "solutions/21340/21340.192-7-55-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -710,7 +716,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1412820467..1412825466"
+          "1132024619..1132029618"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -724,7 +730,8 @@
       },
       "id": 25,
       "active": false,
-      "file": "archive/25.txt"
+      "file": "archive/25.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -739,10 +746,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "775871271..775876270"
+          "1074323368..1074328367"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 3691,
+        "passed": 3707,
         "ran": 6000,
         "first_failure": 1
       },
@@ -753,7 +760,8 @@
       },
       "id": 26,
       "active": true,
-      "file": "solutions/21340/21340.193-7-54-c.txt"
+      "file": "solutions/21340/21340.193-7-54-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -768,7 +776,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "627205741..627210740"
+          "1806418218..1806423217"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -782,7 +790,8 @@
       },
       "id": 27,
       "active": false,
-      "file": "archive/27.txt"
+      "file": "archive/27.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -797,10 +806,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1846852783..1846857782"
+          "1462681836..1462686835"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 3895,
+        "passed": 3883,
         "ran": 6000,
         "first_failure": 1
       },
@@ -811,7 +820,8 @@
       },
       "id": 28,
       "active": false,
-      "file": "archive/28.txt"
+      "file": "archive/28.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -826,7 +836,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "332184951..332189950"
+          "142900496..142905495"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -840,7 +850,8 @@
       },
       "id": 29,
       "active": false,
-      "file": "archive/29.txt"
+      "file": "archive/29.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -855,7 +866,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "53778657..53783656"
+          "251433780..251438779"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -869,7 +880,8 @@
       },
       "id": 30,
       "active": false,
-      "file": "archive/30.txt"
+      "file": "solutions/21340/21340.207-6-55-a.txt",
+      "achievement": true
     },
     {
       "puzzle": "21340",
@@ -884,7 +896,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "779434603..779439602"
+          "658396147..658401146"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -898,7 +910,8 @@
       },
       "id": 31,
       "active": true,
-      "file": "solutions/21340/21340.211-6-34.txt"
+      "file": "solutions/21340/21340.211-6-34.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -913,7 +926,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1772787902..1772792901"
+          "368003141..368008140"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -927,7 +940,8 @@
       },
       "id": 32,
       "active": true,
-      "file": "solutions/21340/21340.220-6-33.txt"
+      "file": "solutions/21340/21340.220-6-33.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -942,10 +956,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1708668150..1708673149"
+          "1131870270..1131875269"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 1611,
+        "passed": 1549,
         "ran": 6000,
         "first_failure": 0
       },
@@ -956,7 +970,8 @@
       },
       "id": 33,
       "active": true,
-      "file": "solutions/21340/21340.222-6-30-c.txt"
+      "file": "solutions/21340/21340.222-6-30-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -971,7 +986,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1730318736..1730323735"
+          "1490945872..1490950871"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -985,7 +1000,8 @@
       },
       "id": 34,
       "active": true,
-      "file": "solutions/21340/21340.222-6-31.txt"
+      "file": "solutions/21340/21340.222-6-31.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -1000,10 +1016,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1832059618..1832064617"
+          "173495994..173500993"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 1632,
+        "passed": 1575,
         "ran": 6000,
         "first_failure": 0
       },
@@ -1014,7 +1030,8 @@
       },
       "id": 35,
       "active": true,
-      "file": "solutions/21340/21340.225-6-29-c.txt"
+      "file": "solutions/21340/21340.225-6-29-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -1029,7 +1046,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1061911374..1061916373"
+          "933487448..933492447"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -1043,7 +1060,8 @@
       },
       "id": 36,
       "active": true,
-      "file": "solutions/21340/21340.227-6-26.txt"
+      "file": "solutions/21340/21340.227-6-26.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -1058,10 +1076,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1780071329..1780076328"
+          "1212214169..1212219168"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 1606,
+        "passed": 1604,
         "ran": 6000,
         "first_failure": 0
       },
@@ -1072,7 +1090,8 @@
       },
       "id": 37,
       "active": true,
-      "file": "solutions/21340/21340.249-6-24-c.txt"
+      "file": "solutions/21340/21340.249-6-24-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -1087,10 +1106,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "2053156074..2053161073"
+          "1093783862..1093788861"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 1655,
+        "passed": 1547,
         "ran": 6000,
         "first_failure": 0
       },
@@ -1101,7 +1120,8 @@
       },
       "id": 38,
       "active": true,
-      "file": "solutions/21340/21340.254-6-23-c.txt"
+      "file": "solutions/21340/21340.254-6-23-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -1116,7 +1136,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "332840482..332845481"
+          "1924427861..1924432860"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -1130,7 +1150,8 @@
       },
       "id": 39,
       "active": true,
-      "file": "solutions/21340/21340.254-6-24.txt"
+      "file": "solutions/21340/21340.254-6-24.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -1145,7 +1166,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "413637798..413642797"
+          "1130906494..1130911493"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -1159,7 +1180,8 @@
       },
       "id": 40,
       "active": true,
-      "file": "solutions/21340/21340.257-6-23.txt"
+      "file": "solutions/21340/21340.257-6-23.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -1174,7 +1196,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1201935648..1201940647"
+          "1683460449..1683465448"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -1188,7 +1210,8 @@
       },
       "id": 41,
       "active": true,
-      "file": "solutions/21340/21340.264-6-22.txt"
+      "file": "solutions/21340/21340.264-6-22-a.txt",
+      "achievement": true
     },
     {
       "puzzle": "21340",
@@ -1203,7 +1226,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "2101548548..2101553547"
+          "1358368542..1358373541"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -1217,7 +1240,8 @@
       },
       "id": 42,
       "active": true,
-      "file": "solutions/21340/21340.265-6-20.txt"
+      "file": "solutions/21340/21340.265-6-20.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -1232,7 +1256,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1255731780..1255736779"
+          "579146011..579151010"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -1246,7 +1270,8 @@
       },
       "id": 43,
       "active": true,
-      "file": "solutions/21340/21340.280-6-19.txt"
+      "file": "solutions/21340/21340.280-6-19.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -1261,7 +1286,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1160884324..1160889323"
+          "842566416..842571415"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -1275,7 +1300,8 @@
       },
       "id": 44,
       "active": true,
-      "file": "solutions/21340/21340.286-6-18.txt"
+      "file": "solutions/21340/21340.286-6-18.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -1290,7 +1316,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "926389531..926394530"
+          "1216980796..1216985795"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -1304,7 +1330,8 @@
       },
       "id": 45,
       "active": true,
-      "file": "solutions/21340/21340.289-6-17.txt"
+      "file": "solutions/21340/21340.289-6-17.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -1319,7 +1346,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "927975813..927980812"
+          "1082665754..1082670753"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -1333,7 +1360,8 @@
       },
       "id": 46,
       "active": true,
-      "file": "solutions/21340/21340.296-6-15.txt"
+      "file": "solutions/21340/21340.296-6-15.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -1348,10 +1376,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "753095213..753100212"
+          "1700221581..1700226580"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 4803,
+        "passed": 4750,
         "ran": 6000,
         "first_failure": 1
       },
@@ -1362,7 +1390,8 @@
       },
       "id": 47,
       "active": true,
-      "file": "solutions/21340/21340.303-6-14-c.txt"
+      "file": "solutions/21340/21340.303-6-14-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "22280",
@@ -8511,7 +8540,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1119083246..1119088245"
+          "1395092489..1395097488"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 0,
@@ -8525,7 +8554,8 @@
       },
       "id": 294,
       "active": true,
-      "file": "solutions/42656/42656.155-7-61-h.txt"
+      "file": "solutions/42656/42656.155-7-61-h.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -8540,7 +8570,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "476460494..476465493"
+          "1062638307..1062643306"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 0,
@@ -8554,7 +8584,8 @@
       },
       "id": 295,
       "active": true,
-      "file": "solutions/42656/42656.155-9-59-h.txt"
+      "file": "solutions/42656/42656.155-9-59-h.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -8569,7 +8600,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1734434773..1734439772"
+          "1732961949..1732966948"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 0,
@@ -8583,7 +8614,8 @@
       },
       "id": 296,
       "active": true,
-      "file": "solutions/42656/42656.156-7-57-h.txt"
+      "file": "solutions/42656/42656.156-7-57-h.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -8598,7 +8630,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1413894258..1413899257"
+          "1407313774..1407318773"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 0,
@@ -8612,7 +8644,8 @@
       },
       "id": 297,
       "active": true,
-      "file": "solutions/42656/42656.157-9-56-h.txt"
+      "file": "solutions/42656/42656.157-9-56-h.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -8627,7 +8660,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1818298447..1818303446"
+          "1055968660..1055973659"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 0,
@@ -8641,7 +8674,8 @@
       },
       "id": 298,
       "active": true,
-      "file": "solutions/42656/42656.158-7-56-h.txt"
+      "file": "solutions/42656/42656.158-7-56-h.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -8656,7 +8690,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1076508558..1076513557"
+          "2069172294..2069177293"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 0,
@@ -8670,7 +8704,8 @@
       },
       "id": 299,
       "active": false,
-      "file": "archive/299.txt"
+      "file": "archive/299.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -8685,7 +8720,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "99804566..99809565"
+          "1160438746..1160443745"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 0,
@@ -8699,7 +8734,8 @@
       },
       "id": 300,
       "active": true,
-      "file": "solutions/42656/42656.160-7-55-h.txt"
+      "file": "solutions/42656/42656.160-7-55-h.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -8714,7 +8750,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "588531156..588536155"
+          "1087374882..1087379881"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 0,
@@ -8728,7 +8764,8 @@
       },
       "id": 301,
       "active": true,
-      "file": "solutions/42656/42656.162-7-54-h.txt"
+      "file": "solutions/42656/42656.162-7-54-h.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -8743,10 +8780,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "307292252..307297251"
+          "145785141..145790140"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 3478,
+        "passed": 3492,
         "ran": 6000,
         "first_failure": 0
       },
@@ -8757,7 +8794,8 @@
       },
       "id": 302,
       "active": false,
-      "file": "archive/302.txt"
+      "file": "archive/302.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -8772,10 +8810,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "2084614910..2084619909"
+          "1677038857..1677043856"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 3460,
+        "passed": 3477,
         "ran": 6000,
         "first_failure": 0
       },
@@ -8786,7 +8824,8 @@
       },
       "id": 303,
       "active": false,
-      "file": "archive/303.txt"
+      "file": "archive/303.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -8801,10 +8840,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1075537735..1075542734"
+          "1965260955..1965265954"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 3524,
+        "passed": 3551,
         "ran": 6000,
         "first_failure": 0
       },
@@ -8815,7 +8854,8 @@
       },
       "id": 304,
       "active": false,
-      "file": "archive/304.txt"
+      "file": "archive/304.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -8830,7 +8870,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1466496085..1466501084"
+          "787437691..787442690"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 0,
@@ -8844,7 +8884,8 @@
       },
       "id": 305,
       "active": false,
-      "file": "archive/305.txt"
+      "file": "archive/305.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -8859,10 +8900,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "507693271..507698270"
+          "1034943514..1034948513"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 3484,
+        "passed": 3467,
         "ran": 6000,
         "first_failure": 0
       },
@@ -8873,7 +8914,8 @@
       },
       "id": 306,
       "active": false,
-      "file": "archive/306.txt"
+      "file": "archive/306.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -8888,10 +8930,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1855940494..1855945493"
+          "1014566091..1014571090"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 4096,
+        "passed": 4152,
         "ran": 6000,
         "first_failure": 0
       },
@@ -8902,7 +8944,8 @@
       },
       "id": 307,
       "active": false,
-      "file": "archive/307.txt"
+      "file": "archive/307.txt",
+      "achievement": true
     },
     {
       "puzzle": "42656",
@@ -8917,10 +8960,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1169798550..1169803549"
+          "973731008..973736007"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 4152,
+        "passed": 4144,
         "ran": 6000,
         "first_failure": 0
       },
@@ -8931,7 +8974,8 @@
       },
       "id": 308,
       "active": false,
-      "file": "archive/308.txt"
+      "file": "archive/308.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -8946,7 +8990,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1019400895..1019405894"
+          "699701857..699706856"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -8960,7 +9004,8 @@
       },
       "id": 309,
       "active": false,
-      "file": "archive/309.txt"
+      "file": "archive/309.txt",
+      "achievement": true
     },
     {
       "puzzle": "42656",
@@ -8975,10 +9020,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "843735408..843740407"
+          "1822028725..1822033724"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 4112,
+        "passed": 4106,
         "ran": 6000,
         "first_failure": 0
       },
@@ -8989,7 +9034,8 @@
       },
       "id": 310,
       "active": false,
-      "file": "archive/310.txt"
+      "file": "archive/310.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9004,7 +9050,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "603439635..603444634"
+          "1315700082..1315705081"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9018,7 +9064,8 @@
       },
       "id": 311,
       "active": false,
-      "file": "archive/311.txt"
+      "file": "archive/311.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9033,10 +9080,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1535543168..1535548167"
+          "259415940..259420939"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 3468,
+        "passed": 3459,
         "ran": 6000,
         "first_failure": 0
       },
@@ -9047,7 +9094,8 @@
       },
       "id": 312,
       "active": true,
-      "file": "solutions/42656/42656.185-6-47-c.txt"
+      "file": "solutions/42656/42656.185-6-47-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9062,7 +9110,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1614697578..1614702577"
+          "1426606862..1426611861"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9076,7 +9124,8 @@
       },
       "id": 313,
       "active": false,
-      "file": "archive/313.txt"
+      "file": "solutions/42656/42656.185-8-58-a.txt",
+      "achievement": true
     },
     {
       "puzzle": "42656",
@@ -9091,10 +9140,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1971053166..1971058165"
+          "281684588..281689587"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 3453,
+        "passed": 3415,
         "ran": 6000,
         "first_failure": 0
       },
@@ -9105,7 +9154,8 @@
       },
       "id": 314,
       "active": true,
-      "file": "solutions/42656/42656.189-6-46-c.txt"
+      "file": "solutions/42656/42656.189-6-46-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9120,10 +9170,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1722596107..1722601106"
+          "510270020..510275019"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 3420,
+        "passed": 3429,
         "ran": 6000,
         "first_failure": 0
       },
@@ -9134,7 +9184,8 @@
       },
       "id": 315,
       "active": true,
-      "file": "solutions/42656/42656.190-6-43-c.txt"
+      "file": "solutions/42656/42656.190-6-43-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9168,10 +9219,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1321450165..1321455164"
+          "1896572717..1896577716"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 3490,
+        "passed": 3440,
         "ran": 6000,
         "first_failure": 0
       },
@@ -9182,7 +9233,8 @@
       },
       "id": 317,
       "active": true,
-      "file": "solutions/42656/42656.191-6-41-c.txt"
+      "file": "solutions/42656/42656.191-6-41-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9197,7 +9249,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1721907861..1721912860"
+          "1296402327..1296407326"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9211,7 +9263,8 @@
       },
       "id": 318,
       "active": true,
-      "file": "solutions/42656/42656.195-6-46.txt"
+      "file": "solutions/42656/42656.195-6-46.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9226,7 +9279,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "730572007..730577006"
+          "50468813..50473812"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9240,7 +9293,8 @@
       },
       "id": 319,
       "active": true,
-      "file": "solutions/42656/42656.196-6-44.txt"
+      "file": "solutions/42656/42656.196-6-44.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9274,7 +9328,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1436640277..1436645276"
+          "1563753331..1563758330"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9288,7 +9342,8 @@
       },
       "id": 321,
       "active": true,
-      "file": "solutions/42656/42656.207-4-32.txt"
+      "file": "solutions/42656/42656.207-4-32.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9303,7 +9358,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "92373302..92378301"
+          "1899811766..1899816765"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9317,7 +9372,8 @@
       },
       "id": 322,
       "active": true,
-      "file": "solutions/42656/42656.208-4-30.txt"
+      "file": "solutions/42656/42656.208-4-30.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9332,7 +9388,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1422853612..1422858611"
+          "291742004..291747003"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9346,7 +9402,8 @@
       },
       "id": 323,
       "active": true,
-      "file": "solutions/42656/42656.209-5-26.txt"
+      "file": "solutions/42656/42656.209-5-26.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9361,7 +9418,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1232929611..1232934610"
+          "1202126319..1202131318"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9375,7 +9432,8 @@
       },
       "id": 324,
       "active": true,
-      "file": "solutions/42656/42656.211-4-29.txt"
+      "file": "solutions/42656/42656.211-4-29.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9390,7 +9448,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "715600940..715605939"
+          "1568693019..1568698018"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9404,7 +9462,8 @@
       },
       "id": 325,
       "active": true,
-      "file": "solutions/42656/42656.211-5-24.txt"
+      "file": "solutions/42656/42656.211-5-24.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9419,7 +9478,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1489668581..1489673580"
+          "340447479..340452478"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9433,7 +9492,8 @@
       },
       "id": 326,
       "active": true,
-      "file": "solutions/42656/42656.213-4-28.txt"
+      "file": "solutions/42656/42656.213-4-28.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9448,7 +9508,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "29010450..29015449"
+          "698670439..698675438"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9462,7 +9522,8 @@
       },
       "id": 327,
       "active": true,
-      "file": "solutions/42656/42656.223-4-27.txt"
+      "file": "solutions/42656/42656.223-4-27.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9477,7 +9538,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1687186352..1687191351"
+          "1611664856..1611669855"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9491,7 +9552,8 @@
       },
       "id": 328,
       "active": true,
-      "file": "solutions/42656/42656.223-5-23.txt"
+      "file": "solutions/42656/42656.223-5-23.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9506,10 +9568,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "7322589..7327588"
+          "1973774982..1973779981"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 1094,
+        "passed": 1095,
         "ran": 6000,
         "first_failure": 0
       },
@@ -9520,7 +9582,8 @@
       },
       "id": 329,
       "active": true,
-      "file": "solutions/42656/42656.224-4-23-c.txt"
+      "file": "solutions/42656/42656.224-4-23-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9535,10 +9598,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1619073552..1619078551"
+          "1560827473..1560832472"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 1084,
+        "passed": 1095,
         "ran": 6000,
         "first_failure": 0
       },
@@ -9549,7 +9612,8 @@
       },
       "id": 330,
       "active": true,
-      "file": "solutions/42656/42656.226-4-22-c.txt"
+      "file": "solutions/42656/42656.226-4-22-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9564,7 +9628,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1390504773..1390509772"
+          "2134285342..2134290341"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9578,7 +9642,8 @@
       },
       "id": 331,
       "active": true,
-      "file": "solutions/42656/42656.229-6-22.txt"
+      "file": "solutions/42656/42656.229-6-22.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9593,7 +9658,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1602638987..1602643986"
+          "1663848751..1663853750"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9607,7 +9672,8 @@
       },
       "id": 332,
       "active": true,
-      "file": "solutions/42656/42656.232-6-21.txt"
+      "file": "solutions/42656/42656.232-6-21.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9622,7 +9688,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1239762351..1239767350"
+          "215550997..215555996"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9636,7 +9702,8 @@
       },
       "id": 333,
       "active": true,
-      "file": "solutions/42656/42656.237-4-26.txt"
+      "file": "solutions/42656/42656.237-4-26.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9651,7 +9718,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "341929945..341934944"
+          "1322174154..1322179153"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9665,7 +9732,8 @@
       },
       "id": 334,
       "active": true,
-      "file": "solutions/42656/42656.239-4-25.txt"
+      "file": "solutions/42656/42656.239-4-25.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9680,10 +9748,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1017963535..1017968534"
+          "1880806542..1880811541"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 3164,
+        "passed": 3201,
         "ran": 6000,
         "first_failure": 2
       },
@@ -9694,7 +9762,8 @@
       },
       "id": 335,
       "active": false,
-      "file": "archive/335.txt"
+      "file": "archive/335.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9709,10 +9778,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "918616047..918621046"
+          "1001635621..1001640620"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 5963,
+        "passed": 5953,
         "ran": 6000,
         "first_failure": 422
       },
@@ -9723,7 +9792,8 @@
       },
       "id": 336,
       "active": true,
-      "file": "solutions/42656/42656.241-3-29-c.txt"
+      "file": "solutions/42656/42656.241-3-29-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9738,7 +9808,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1189536776..1189541775"
+          "1985526512..1985531511"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9752,7 +9822,8 @@
       },
       "id": 337,
       "active": true,
-      "file": "solutions/42656/42656.241-5-22.txt"
+      "file": "solutions/42656/42656.241-5-22.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9767,7 +9838,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1717974976..1717979975"
+          "1630855095..1630860094"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9781,7 +9852,8 @@
       },
       "id": 338,
       "active": true,
-      "file": "solutions/42656/42656.242-3-30.txt"
+      "file": "solutions/42656/42656.242-3-30.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9796,7 +9868,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1905690349..1905695348"
+          "1483760523..1483765522"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9810,7 +9882,8 @@
       },
       "id": 339,
       "active": true,
-      "file": "solutions/42656/42656.243-3-29.txt"
+      "file": "solutions/42656/42656.243-3-29.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9825,10 +9898,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1825473772..1825478771"
+          "932918561..932923560"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 3646,
+        "passed": 3657,
         "ran": 6000,
         "first_failure": 0
       },
@@ -9839,7 +9912,8 @@
       },
       "id": 340,
       "active": false,
-      "file": "archive/340.txt"
+      "file": "archive/340.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9854,10 +9928,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1127145370..1127150369"
+          "396030387..396035386"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 4737,
+        "passed": 4723,
         "ran": 6000,
         "first_failure": 7
       },
@@ -9868,7 +9942,8 @@
       },
       "id": 341,
       "active": true,
-      "file": "solutions/42656/42656.251-3-25-c.txt"
+      "file": "solutions/42656/42656.251-3-25-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9883,7 +9958,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1099094236..1099099235"
+          "186782233..186787232"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9897,7 +9972,8 @@
       },
       "id": 342,
       "active": true,
-      "file": "solutions/42656/42656.252-3-25.txt"
+      "file": "solutions/42656/42656.252-3-25.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9912,7 +9988,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1645521464..1645526463"
+          "459833851..459838850"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -9926,7 +10002,8 @@
       },
       "id": 343,
       "active": true,
-      "file": "solutions/42656/42656.252-5-20.txt"
+      "file": "solutions/42656/42656.252-5-20.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9941,10 +10018,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "21208141..21213140"
+          "2045926556..2045931555"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 2388,
+        "passed": 2450,
         "ran": 6000,
         "first_failure": 0
       },
@@ -9955,7 +10032,8 @@
       },
       "id": 344,
       "active": true,
-      "file": "solutions/42656/42656.253-4-21-c.txt"
+      "file": "solutions/42656/42656.253-4-21-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9970,10 +10048,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "337103789..337108788"
+          "28666151..28671150"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 4726,
+        "passed": 4724,
         "ran": 6000,
         "first_failure": 7
       },
@@ -9984,7 +10062,8 @@
       },
       "id": 345,
       "active": true,
-      "file": "solutions/42656/42656.254-3-22-c.txt"
+      "file": "solutions/42656/42656.254-3-22-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -9999,7 +10078,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1973768871..1973773870"
+          "1421312662..1421317661"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -10013,7 +10092,8 @@
       },
       "id": 346,
       "active": true,
-      "file": "solutions/42656/42656.254-4-24.txt"
+      "file": "solutions/42656/42656.254-4-24.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -10028,7 +10108,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1824735137..1824740136"
+          "2102862080..2102867079"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -10042,7 +10122,8 @@
       },
       "id": 347,
       "active": true,
-      "file": "solutions/42656/42656.255-3-23.txt"
+      "file": "solutions/42656/42656.255-3-23.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -10057,7 +10138,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1602282375..1602287374"
+          "1366796049..1366801048"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -10071,7 +10152,8 @@
       },
       "id": 348,
       "active": true,
-      "file": "solutions/42656/42656.256-4-20.txt"
+      "file": "solutions/42656/42656.256-4-20.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -10086,7 +10168,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "935242764..935247763"
+          "15206798..15211797"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -10100,7 +10182,8 @@
       },
       "id": 349,
       "active": true,
-      "file": "solutions/42656/42656.260-3-21.txt"
+      "file": "solutions/42656/42656.260-3-21.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -10115,10 +10198,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1267999207..1268004206"
+          "684027200..684032199"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 4568,
+        "passed": 4598,
         "ran": 6000,
         "first_failure": 9
       },
@@ -10129,7 +10212,8 @@
       },
       "id": 350,
       "active": true,
-      "file": "solutions/42656/42656.267-3-20-c.txt"
+      "file": "solutions/42656/42656.267-3-20-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -10144,10 +10228,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1261479070..1261484069"
+          "2041515872..2041520871"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 4910,
+        "passed": 4938,
         "ran": 6000,
         "first_failure": 0
       },
@@ -10158,7 +10242,8 @@
       },
       "id": 351,
       "active": true,
-      "file": "solutions/42656/42656.268-3-18-c.txt"
+      "file": "solutions/42656/42656.268-3-18-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -10173,7 +10258,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "2041987784..2041992783"
+          "84492350..84497349"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -10187,7 +10272,8 @@
       },
       "id": 352,
       "active": true,
-      "file": "solutions/42656/42656.272-3-17.txt"
+      "file": "solutions/42656/42656.272-3-17.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -10202,7 +10288,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1591341513..1591346512"
+          "359919545..359924544"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -10216,7 +10302,8 @@
       },
       "id": 353,
       "active": true,
-      "file": "solutions/42656/42656.280-3-16.txt"
+      "file": "solutions/42656/42656.280-3-16.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -10231,7 +10318,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "710528149..710533148"
+          "297060476..297065475"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -10245,7 +10332,8 @@
       },
       "id": 354,
       "active": true,
-      "file": "solutions/42656/42656.290-3-15.txt"
+      "file": "solutions/42656/42656.290-3-15.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -10260,10 +10348,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1169953634..1169958633"
+          "1116011032..1116016031"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 4034,
+        "passed": 3970,
         "ran": 6000,
         "first_failure": 0
       },
@@ -10274,7 +10362,8 @@
       },
       "id": 355,
       "active": true,
-      "file": "solutions/42656/42656.291-3-14-c.txt"
+      "file": "solutions/42656/42656.291-3-14-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -10289,10 +10378,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1764749465..1764754464"
+          "883921443..883926442"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 4987,
+        "passed": 5008,
         "ran": 6000,
         "first_failure": 4
       },
@@ -10303,7 +10392,8 @@
       },
       "id": 356,
       "active": true,
-      "file": "solutions/42656/42656.293-3-12-c.txt"
+      "file": "solutions/42656/42656.293-3-12-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -10318,7 +10408,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "712226129..712231128"
+          "386556662..386561661"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -10332,7 +10422,8 @@
       },
       "id": 357,
       "active": true,
-      "file": "solutions/42656/42656.294-3-12.txt"
+      "file": "solutions/42656/42656.294-3-12.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -10347,7 +10438,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1569700026..1569705025"
+          "214426776..214431775"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -10361,7 +10452,8 @@
       },
       "id": 358,
       "active": true,
-      "file": "solutions/42656/42656.311-3-11.txt"
+      "file": "solutions/42656/42656.311-3-11.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -10376,7 +10468,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "628790785..628795784"
+          "2138002851..2138007850"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -10390,7 +10482,8 @@
       },
       "id": 359,
       "active": true,
-      "file": "solutions/42656/42656.313-4-9.txt"
+      "file": "solutions/42656/42656.313-4-9.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -10405,7 +10498,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "654787733..654792732"
+          "26419678..26424677"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -10419,7 +10512,8 @@
       },
       "id": 360,
       "active": true,
-      "file": "solutions/42656/42656.314-3-8.txt"
+      "file": "solutions/42656/42656.314-3-8.txt",
+      "achievement": false
     },
     {
       "puzzle": "43786",
@@ -23461,7 +23555,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "988264833..988269832"
+          "950868168..950873167"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -23481,7 +23575,8 @@
       "file": "archive/814.txt",
       "based_on": [
         309
-      ]
+      ],
+      "achievement": false
     },
     {
       "puzzle": "UNKNOWN",
@@ -23882,7 +23977,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1963650475..1963655474"
+          "980396888..980401887"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -23902,7 +23997,8 @@
       "file": "archive/826.txt",
       "based_on": [
         814
-      ]
+      ],
+      "achievement": false
     },
     {
       "puzzle": "41427",
@@ -23987,7 +24083,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1301673846..1301678845"
+          "1078049101..1078054100"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -24007,7 +24103,8 @@
       "file": "archive/829.txt",
       "based_on": [
         826
-      ]
+      ],
+      "achievement": false
     },
     {
       "puzzle": "41427",
@@ -24267,7 +24364,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1052197487..1052202486"
+          "323743697..323748696"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -24287,7 +24384,8 @@
       "file": "archive/837.txt",
       "based_on": [
         829
-      ]
+      ],
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -24302,7 +24400,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "246461853..246466852"
+          "308004861..308009860"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -24322,7 +24420,8 @@
       "file": "archive/838.txt",
       "based_on": [
         22
-      ]
+      ],
+      "achievement": false
     },
     {
       "puzzle": "53897",
@@ -24372,7 +24471,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "492755025..492760024"
+          "324943248..324948247"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -24392,7 +24491,8 @@
       },
       "id": 840,
       "active": false,
-      "file": "archive/840.txt"
+      "file": "archive/840.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -24407,7 +24507,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1144852704..1144857703"
+          "1126808050..1126813049"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -24428,7 +24528,8 @@
       },
       "id": 841,
       "active": true,
-      "file": "solutions/21340/21340.364-6-14.txt"
+      "file": "solutions/21340/21340.364-6-14.txt",
+      "achievement": false
     },
     {
       "puzzle": "60099",
@@ -24828,7 +24929,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "2091429221..2091434220"
+          "1450299014..1450304013"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -24848,7 +24949,8 @@
       },
       "id": 853,
       "active": false,
-      "file": "archive/853.txt"
+      "file": "archive/853.txt",
+      "achievement": false
     },
     {
       "puzzle": "43786",
@@ -25315,7 +25417,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1517399460..1517404459"
+          "809949548..809954547"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -25335,7 +25437,8 @@
       },
       "id": 867,
       "active": false,
-      "file": "archive/867.txt"
+      "file": "archive/867.txt",
+      "achievement": false
     },
     {
       "puzzle": "41427",
@@ -25420,7 +25523,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "546493509..546498508"
+          "1514931910..1514936909"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -25440,7 +25543,8 @@
       },
       "id": 870,
       "active": true,
-      "file": "solutions/21340/21340.180-7-96.txt"
+      "file": "solutions/21340/21340.180-7-96.txt",
+      "achievement": false
     },
     {
       "puzzle": "43786",
@@ -80581,7 +80685,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "269890887..269895886"
+          "187969137..187974136"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -80601,7 +80705,8 @@
       },
       "id": 2590,
       "active": false,
-      "file": "archive/2590.txt"
+      "file": "archive/2590.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -80616,7 +80721,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1804249859..1804254858"
+          "1081332115..1081337114"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -80636,7 +80741,8 @@
       },
       "id": 2591,
       "active": false,
-      "file": "archive/2591.txt"
+      "file": "archive/2591.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -80651,7 +80757,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "631146253..631151252"
+          "1720082662..1720087661"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -80671,7 +80777,8 @@
       },
       "id": 2592,
       "active": false,
-      "file": "archive/2592.txt"
+      "file": "archive/2592.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -80686,7 +80793,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "327850580..327855579"
+          "1011553566..1011558565"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -80706,7 +80813,8 @@
       },
       "id": 2593,
       "active": false,
-      "file": "archive/2593.txt"
+      "file": "archive/2593.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -80721,7 +80829,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1574800130..1574805129"
+          "1580377845..1580382844"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -80742,7 +80850,8 @@
       },
       "id": 2594,
       "active": false,
-      "file": "archive/2594.txt"
+      "file": "archive/2594.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -80757,7 +80866,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "799723191..799728190"
+          "1347301652..1347306651"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -80777,7 +80886,8 @@
       },
       "id": 2595,
       "active": false,
-      "file": "archive/2595.txt"
+      "file": "solutions/42656/42656.182-8-61-a.txt",
+      "achievement": true
     },
     {
       "puzzle": "62711",
@@ -81007,7 +81117,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1508333990..1508338989"
+          "2086594567..2086599566"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -81027,7 +81137,8 @@
       },
       "id": 2602,
       "active": false,
-      "file": "archive/2602.txt"
+      "file": "archive/2602.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -81042,7 +81153,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "167085046..167090045"
+          "2121233382..2121238381"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -81062,7 +81173,8 @@
       },
       "id": 2603,
       "active": false,
-      "file": "archive/2603.txt"
+      "file": "archive/2603.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -81077,7 +81189,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "889313855..889318854"
+          "872840059..872845058"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -81097,7 +81209,8 @@
       },
       "id": 2604,
       "active": false,
-      "file": "archive/2604.txt"
+      "file": "archive/2604.txt",
+      "achievement": false
     },
     {
       "puzzle": "41427",
@@ -82617,7 +82730,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "234017774..234022773"
+          "1252564053..1252569052"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -82637,7 +82750,8 @@
       },
       "id": 2647,
       "active": true,
-      "file": "solutions/21340/21340.184-6-88.txt"
+      "file": "solutions/21340/21340.184-6-88.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -82652,10 +82766,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1370720920..1370725919"
+          "457559517..457564516"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 2776,
+        "passed": 2706,
         "ran": 6000,
         "first_failure": 2
       },
@@ -82672,7 +82786,8 @@
       },
       "id": 2648,
       "active": true,
-      "file": "solutions/21340/21340.178-6-84-c.txt"
+      "file": "solutions/21340/21340.178-6-84-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "20176",
@@ -82946,10 +83061,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1477413074..1477418073"
+          "1335358356..1335363355"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 1684,
+        "passed": 1630,
         "ran": 6000,
         "first_failure": 0
       },
@@ -82966,7 +83081,8 @@
       },
       "id": 2656,
       "active": true,
-      "file": "solutions/21340/21340.177-7-93-c.txt"
+      "file": "solutions/21340/21340.177-7-93-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "62711",
@@ -83954,7 +84070,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "162602919..162607918"
+          "218356026..218361025"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -83974,7 +84090,8 @@
       },
       "id": 2684,
       "active": true,
-      "file": "solutions/42656/42656.259-3-22.txt"
+      "file": "solutions/42656/42656.259-3-22.txt",
+      "achievement": false
     },
     {
       "puzzle": "20176",
@@ -86130,7 +86247,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "355200402..355205401"
+          "1187216225..1187221224"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -86152,7 +86269,8 @@
       },
       "id": 2744,
       "active": false,
-      "file": "archive/2744.txt"
+      "file": "archive/2744.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -86167,7 +86285,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "2039848458..2039853457"
+          "1958667502..1958672501"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -86189,7 +86307,8 @@
       },
       "id": 2745,
       "active": false,
-      "file": "archive/2745.txt"
+      "file": "archive/2745.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -86204,10 +86323,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "284310049..284315048"
+          "1563908541..1563913540"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 5667,
+        "passed": 5654,
         "ran": 6000,
         "first_failure": 0
       },
@@ -86226,7 +86345,8 @@
       },
       "id": 2746,
       "active": false,
-      "file": "archive/2746.txt"
+      "file": "archive/2746.txt",
+      "achievement": false
     },
     {
       "puzzle": "63534",
@@ -87907,7 +88027,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1280267596..1280272595"
+          "1848923517..1848928516"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -87928,7 +88048,8 @@
       },
       "id": 2792,
       "active": true,
-      "file": "solutions/42656/42656.239-3-34.txt"
+      "file": "solutions/42656/42656.239-3-34.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -87943,10 +88064,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "222798821..222803820"
+          "149083397..149088396"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 4649,
+        "passed": 4618,
         "ran": 6000,
         "first_failure": 2
       },
@@ -87964,7 +88085,8 @@
       },
       "id": 2793,
       "active": true,
-      "file": "solutions/42656/42656.245-3-27-c.txt"
+      "file": "solutions/42656/42656.245-3-27-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "52544",
@@ -89323,7 +89445,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1186404665..1186409664"
+          "528670872..528675871"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -89345,7 +89467,8 @@
       },
       "id": 2830,
       "active": true,
-      "file": "solutions/21340/21340.192-6-58.txt"
+      "file": "solutions/21340/21340.192-6-58.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -89360,7 +89483,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "846626926..846631925"
+          "130314281..130319280"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -89380,7 +89503,8 @@
       },
       "id": 2831,
       "active": true,
-      "file": "solutions/21340/21340.193-6-56.txt"
+      "file": "solutions/21340/21340.193-6-56.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -89395,7 +89519,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1341679672..1341684671"
+          "2071924183..2071929182"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -89415,7 +89539,8 @@
       },
       "id": 2832,
       "active": true,
-      "file": "solutions/21340/21340.196-6-54.txt"
+      "file": "solutions/21340/21340.196-6-54.txt",
+      "achievement": false
     },
     {
       "puzzle": "61212",
@@ -91686,7 +91811,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "2121563161..2121568160"
+          "808262471..808267470"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 0,
@@ -91707,7 +91832,8 @@
       },
       "id": 2895,
       "active": false,
-      "file": "archive/2895.txt"
+      "file": "archive/2895.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -91722,7 +91848,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "2114648800..2114653799"
+          "1336512897..1336517896"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 0,
@@ -91744,7 +91870,8 @@
       },
       "id": 2896,
       "active": true,
-      "file": "solutions/42656/42656.152-9-65-h.txt"
+      "file": "solutions/42656/42656.152-9-65-h.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -91759,7 +91886,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1633089534..1633094533"
+          "695984192..695989191"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 0,
@@ -91780,7 +91907,8 @@
       },
       "id": 2897,
       "active": true,
-      "file": "solutions/42656/42656.153-7-66-h.txt"
+      "file": "solutions/42656/42656.153-7-66-h.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -91795,7 +91923,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "224833772..224838771"
+          "1285315780..1285320779"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 0,
@@ -91817,7 +91945,8 @@
       },
       "id": 2898,
       "active": true,
-      "file": "solutions/42656/42656.153-9-64-h.txt"
+      "file": "solutions/42656/42656.153-9-64-h.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -91832,7 +91961,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1630027320..1630032319"
+          "1605390264..1605395263"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 0,
@@ -91853,7 +91982,8 @@
       },
       "id": 2899,
       "active": true,
-      "file": "solutions/42656/42656.154-7-65-h.txt"
+      "file": "solutions/42656/42656.154-7-65-h.txt",
+      "achievement": false
     },
     {
       "puzzle": "33762",
@@ -94178,7 +94308,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "662133238..662138237"
+          "1492748513..1492753512"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 0,
@@ -94198,7 +94328,8 @@
       },
       "id": 2965,
       "active": true,
-      "file": "solutions/42656/42656.151-7-69-h.txt"
+      "file": "solutions/42656/42656.151-7-69-h.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -94213,7 +94344,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "636207320..636212319"
+          "1762017499..1762022498"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 0,
@@ -94233,7 +94364,8 @@
       },
       "id": 2966,
       "active": true,
-      "file": "solutions/42656/42656.152-7-67-h.txt"
+      "file": "solutions/42656/42656.152-7-67-h.txt",
+      "achievement": false
     },
     {
       "puzzle": "31904",
@@ -94341,10 +94473,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1054994756..1054999755"
+          "1069398572..1069403571"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 5691,
+        "passed": 5661,
         "ran": 6000,
         "first_failure": 0
       },
@@ -94361,7 +94493,8 @@
       },
       "id": 2970,
       "active": true,
-      "file": "solutions/21340/21340.196-6-53-c.txt"
+      "file": "solutions/21340/21340.196-6-53-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "31904",
@@ -94411,7 +94544,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "154303307..154308306"
+          "1513108368..1513113367"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -94431,7 +94564,8 @@
       },
       "id": 2972,
       "active": false,
-      "file": "archive/2972.txt"
+      "file": "archive/2972.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -94446,7 +94580,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1799800128..1799805127"
+          "1575009800..1575014799"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -94466,7 +94600,8 @@
       },
       "id": 2973,
       "active": true,
-      "file": "solutions/42656/42656.243-5-21.txt"
+      "file": "solutions/42656/42656.243-5-21.txt",
+      "achievement": false
     },
     {
       "puzzle": "62711",
@@ -94796,7 +94931,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "2030620668..2030625667"
+          "196912518..196917517"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -94816,7 +94951,8 @@
       },
       "id": 2983,
       "active": false,
-      "file": "archive/2983.txt"
+      "file": "archive/2983.txt",
+      "achievement": false
     },
     {
       "puzzle": "63534",
@@ -98099,7 +98235,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "667747474..667752473"
+          "2081691731..2081696730"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -98119,7 +98255,8 @@
       },
       "id": 3076,
       "active": false,
-      "file": "archive/3076.txt"
+      "file": "archive/3076.txt",
+      "achievement": false
     },
     {
       "puzzle": "20176",
@@ -98170,7 +98307,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "2122198312..2122203311"
+          "197311358..197316357"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -98193,7 +98330,8 @@
       },
       "id": 3078,
       "active": true,
-      "file": "solutions/42656/42656.168-7-41.txt"
+      "file": "solutions/42656/42656.168-7-41.txt",
+      "achievement": false
     },
     {
       "puzzle": "43786",
@@ -99167,7 +99305,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "387756974..387761973"
+          "1020915438..1020920437"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -99188,7 +99326,8 @@
       },
       "id": 3106,
       "active": false,
-      "file": "archive/3106.txt"
+      "file": "archive/3106.txt",
+      "achievement": false
     },
     {
       "puzzle": "31904",
@@ -99663,7 +99802,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1314812970..1314817969"
+          "310843305..310848304"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -99683,7 +99822,8 @@
       },
       "id": 3120,
       "active": true,
-      "file": "solutions/42656/42656.167-7-42.txt"
+      "file": "solutions/42656/42656.167-7-42.txt",
+      "achievement": false
     },
     {
       "puzzle": "21340",
@@ -99698,7 +99838,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "2004523171..2004528170"
+          "1771846110..1771851109"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -99719,7 +99859,8 @@
       },
       "id": 3121,
       "active": true,
-      "file": "solutions/21340/21340.179-8-101.txt"
+      "file": "solutions/21340/21340.179-8-101.txt",
+      "achievement": false
     },
     {
       "puzzle": "52544",
@@ -99806,7 +99947,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "390962134..390967133"
+          "55535061..55540060"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -99826,7 +99967,8 @@
       },
       "id": 3124,
       "active": true,
-      "file": "solutions/42656/42656.166-8-74.txt"
+      "file": "solutions/42656/42656.166-8-74.txt",
+      "achievement": false
     },
     {
       "puzzle": "70601",
@@ -99949,7 +100091,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "975935052..975940051"
+          "2099116263..2099121262"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -99969,7 +100111,8 @@
       },
       "id": 3128,
       "active": true,
-      "file": "solutions/42656/42656.165-8-82.txt"
+      "file": "solutions/42656/42656.165-8-82.txt",
+      "achievement": false
     },
     {
       "puzzle": "62711",
@@ -100054,10 +100197,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "387100738..387105737"
+          "446814941..446819940"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 4976,
+        "passed": 5012,
         "ran": 6000,
         "first_failure": 4
       },
@@ -100074,7 +100217,8 @@
       },
       "id": 3131,
       "active": false,
-      "file": "archive/3131.txt"
+      "file": "archive/3131.txt",
+      "achievement": false
     },
     {
       "puzzle": "53897",
@@ -100370,7 +100514,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1640221850..1640226849"
+          "1528686993..1528691992"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -100390,7 +100534,8 @@
       },
       "id": 3140,
       "active": false,
-      "file": "archive/3140.txt"
+      "file": "archive/3140.txt",
+      "achievement": false
     },
     {
       "puzzle": "62711",
@@ -100685,7 +100830,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "984039754..984044753"
+          "453753117..453758116"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -100705,7 +100850,8 @@
       },
       "id": 3149,
       "active": false,
-      "file": "archive/3149.txt"
+      "file": "archive/3149.txt",
+      "achievement": false
     },
     {
       "puzzle": "53897",
@@ -100755,7 +100901,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1574172912..1574177911"
+          "50560726..50565725"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -100775,7 +100921,8 @@
       },
       "id": 3151,
       "active": true,
-      "file": "solutions/42656/42656.163-7-92.txt"
+      "file": "solutions/42656/42656.163-7-92.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -100790,10 +100937,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "753143518..753148517"
+          "1675969646..1675974645"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 1795,
+        "passed": 1791,
         "ran": 6000,
         "first_failure": 0
       },
@@ -100810,7 +100957,8 @@
       },
       "id": 3152,
       "active": false,
-      "file": "archive/3152.txt"
+      "file": "archive/3152.txt",
+      "achievement": false
     },
     {
       "puzzle": "70601",
@@ -100860,10 +101008,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1396305719..1396310718"
+          "2110420472..2110425471"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 2960,
+        "passed": 2958,
         "ran": 6000,
         "first_failure": 2
       },
@@ -100880,7 +101028,8 @@
       },
       "id": 3154,
       "active": true,
-      "file": "solutions/42656/42656.162-7-71-c.txt"
+      "file": "solutions/42656/42656.162-7-71-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "61212",
@@ -101740,10 +101889,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "2081649408..2081654407"
+          "464447926..464452925"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 4109,
+        "passed": 4090,
         "ran": 6000,
         "first_failure": 7
       },
@@ -101760,7 +101909,8 @@
       },
       "id": 3179,
       "active": true,
-      "file": "solutions/42656/42656.159-9-49-c.txt"
+      "file": "solutions/42656/42656.159-9-49-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -101775,7 +101925,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "846040372..846045371"
+          "1519322381..1519327380"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -101795,7 +101945,8 @@
       },
       "id": 3180,
       "active": false,
-      "file": "archive/3180.txt"
+      "file": "archive/3180.txt",
+      "achievement": false
     },
     {
       "puzzle": "62711",
@@ -102236,7 +102387,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1291626483..1291631482"
+          "373977405..373982404"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -102256,7 +102407,8 @@
       },
       "id": 3193,
       "active": false,
-      "file": "archive/3193.txt"
+      "file": "archive/3193.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -102271,7 +102423,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1713581149..1713586148"
+          "1676660678..1676665677"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -102291,7 +102443,8 @@
       },
       "id": 3194,
       "active": false,
-      "file": "archive/3194.txt"
+      "file": "archive/3194.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -102306,7 +102459,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "209409533..209414532"
+          "1309287244..1309292243"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -102326,7 +102479,8 @@
       },
       "id": 3195,
       "active": false,
-      "file": "archive/3195.txt"
+      "file": "archive/3195.txt",
+      "achievement": false
     },
     {
       "puzzle": "70601",
@@ -103197,7 +103351,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "911355930..911360929"
+          "1452096760..1452101759"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -103217,7 +103371,8 @@
       },
       "id": 3220,
       "active": false,
-      "file": "archive/3220.txt"
+      "file": "archive/3220.txt",
+      "achievement": false
     },
     {
       "puzzle": "22280",
@@ -104296,7 +104451,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1399881220..1399886219"
+          "39346525..39351524"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -104316,7 +104471,8 @@
       },
       "id": 3251,
       "active": false,
-      "file": "archive/3251.txt"
+      "file": "archive/3251.txt",
+      "achievement": false
     },
     {
       "puzzle": "53897",
@@ -104512,7 +104668,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1506821271..1506826270"
+          "322479594..322484593"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -104532,7 +104688,8 @@
       },
       "id": 3257,
       "active": false,
-      "file": "archive/3257.txt"
+      "file": "archive/3257.txt",
+      "achievement": false
     },
     {
       "puzzle": "22280",
@@ -105088,7 +105245,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "626633926..626638925"
+          "1083881364..1083886363"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -105108,7 +105265,8 @@
       },
       "id": 3273,
       "active": true,
-      "file": "solutions/21340/21340.178-8-114.txt"
+      "file": "solutions/21340/21340.178-8-114.txt",
+      "achievement": false
     },
     {
       "puzzle": "70601",
@@ -105521,7 +105679,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1967744598..1967749597"
+          "213983032..213988031"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -105541,7 +105699,8 @@
       },
       "id": 3285,
       "active": false,
-      "file": "archive/3285.txt"
+      "file": "archive/3285.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -105556,7 +105715,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "534034594..534039593"
+          "58236044..58241043"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -105576,7 +105735,8 @@
       },
       "id": 3286,
       "active": true,
-      "file": "solutions/42656/42656.160-9-71.txt"
+      "file": "solutions/42656/42656.160-9-71.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -105591,7 +105751,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "517317082..517322081"
+          "793252827..793257826"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -105611,7 +105771,8 @@
       },
       "id": 3287,
       "active": false,
-      "file": "archive/3287.txt"
+      "file": "archive/3287.txt",
+      "achievement": false
     },
     {
       "puzzle": "62711",
@@ -105874,7 +106035,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1392347361..1392352360"
+          "1442291419..1442296418"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -105894,7 +106055,8 @@
       },
       "id": 3295,
       "active": true,
-      "file": "solutions/42656/42656.162-9-63.txt"
+      "file": "solutions/42656/42656.162-9-63.txt",
+      "achievement": false
     },
     {
       "puzzle": "62711",
@@ -107158,7 +107320,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1241806130..1241811129"
+          "1764867594..1764872593"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -107178,7 +107340,8 @@
       },
       "id": 3331,
       "active": true,
-      "file": "solutions/42656/42656.159-9-117.txt"
+      "file": "solutions/42656/42656.159-9-117.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -107193,10 +107356,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "280212330..280217329"
+          "41444680..41449679"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 4227,
+        "passed": 4226,
         "ran": 6000,
         "first_failure": 0
       },
@@ -107213,7 +107376,8 @@
       },
       "id": 3332,
       "active": true,
-      "file": "solutions/42656/42656.158-9-100-c.txt"
+      "file": "solutions/42656/42656.158-9-100-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -107228,7 +107392,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "1603828628..1603833627"
+          "1324389014..1324394013"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -107248,7 +107412,8 @@
       },
       "id": 3333,
       "active": true,
-      "file": "solutions/42656/42656.158-9-118.txt"
+      "file": "solutions/42656/42656.158-9-118.txt",
+      "achievement": false
     },
     {
       "puzzle": "42656",
@@ -107263,10 +107428,10 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "882347258..882352257"
+          "851294012..851299011"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "passed": 5447,
+        "passed": 5453,
         "ran": 6000,
         "first_failure": 18
       },
@@ -107283,7 +107448,8 @@
       },
       "id": 3334,
       "active": true,
-      "file": "solutions/42656/42656.157-9-119-c.txt"
+      "file": "solutions/42656/42656.157-9-119-c.txt",
+      "achievement": false
     },
     {
       "puzzle": "20176",
@@ -107894,7 +108060,7 @@
         "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
         "ranges": [
           "0..999",
-          "828600802..828605801"
+          "1800906184..1800911183"
         ],
         "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "passed": 6000,
@@ -107915,7 +108081,8 @@
       },
       "id": 3352,
       "active": true,
-      "file": "solutions/42656/42656.157-9-124.txt"
+      "file": "solutions/42656/42656.157-9-124.txt",
+      "achievement": false
     },
     {
       "puzzle": "61212",
@@ -108091,6 +108258,1926 @@
       "id": 3357,
       "active": true,
       "file": "solutions/41427/41427.126-10-122-c.txt"
+    },
+    {
+      "puzzle": "00150",
+      "score": [
+        100001,
+        8,
+        12
+      ],
+      "category": "normal",
+      "sha256": "00dbf9b5c663a14eae840c804873730e127c9a8e6dcd830e73a0a156054924ef",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "202603162..202608161"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Brian142857",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "100001/8/12/a"
+      },
+      "id": 3358,
+      "active": false,
+      "file": "solutions/00150/00150.100001-8-12-a.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        203,
+        6,
+        64
+      ],
+      "category": "c",
+      "sha256": "15fa698cf66e1a4e99e0f6d6bb121e838529e56fe4952693e589749984d0b89c",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1721887977..1721892976"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 2358,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "achievement": true,
+      "credits": "LongingForRest/Hersmunch",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "203/6/64/ac"
+      },
+      "id": 3359,
+      "active": false,
+      "file": "solutions/21340/21340.203-6-64-ac.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        204,
+        6,
+        57
+      ],
+      "category": "normal",
+      "sha256": "92f7c9442c0ce0c834de72dbceb5da431096be29826839ec17a0adc226b0ee8a",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1087437955..1087442954"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "LongingForRest/Hersmunch",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "204/6/57/a"
+      },
+      "id": 3360,
+      "active": false,
+      "file": "solutions/21340/21340.204-6-57-a.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        214,
+        6,
+        53
+      ],
+      "category": "normal",
+      "sha256": "3e4d3fef83e754ffaf5b531ed3938a0b3778f17febde66c3f5d85b7ae68ecff5",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1167081729..1167086728"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "LongingForRest/Hersmunch",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "214/6/53/a"
+      },
+      "id": 3361,
+      "active": false,
+      "file": "solutions/21340/21340.214-6-53-a.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        216,
+        6,
+        38
+      ],
+      "category": "c",
+      "sha256": "998e8ed2839cf1421bec8361798bdbd1471c0f711f28d9286bcccac2d7e3079e",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "813923034..813928033"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 5668,
+        "ran": 6000,
+        "first_failure": 1
+      },
+      "achievement": true,
+      "credits": "easone/Hersmunch",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "216/6/38/ac"
+      },
+      "id": 3362,
+      "active": false,
+      "file": "solutions/21340/21340.216-6-38-ac.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        216,
+        6,
+        39
+      ],
+      "category": "normal",
+      "sha256": "dd6d850b3690e454d40c7c92586e587d8baa38902956a617b9aea51888976415",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2047916735..2047921734"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "easone/Hersmunch",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "216/6/39/a"
+      },
+      "id": 3363,
+      "active": false,
+      "file": "solutions/21340/21340.216-6-39-a.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        217,
+        6,
+        38
+      ],
+      "category": "normal",
+      "sha256": "a0c84206e12a2cc9c491f99701973b674d73d90765c462f002e07713c8b5ebd9",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1959759917..1959764916"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "easone/Hersmunch",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "217/6/38/a"
+      },
+      "id": 3364,
+      "active": false,
+      "file": "solutions/21340/21340.217-6-38-a.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        219,
+        6,
+        37
+      ],
+      "category": "normal",
+      "sha256": "75a4086116e7b53c7ec5dd9a2cc2a9c9a07ef66c4ac76ee232ce1bbcce4ec9a1",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1290768448..1290773447"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "easone/Hersmunch",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "219/6/37/a"
+      },
+      "id": 3365,
+      "active": false,
+      "file": "solutions/21340/21340.219-6-37-a.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        223,
+        6,
+        36
+      ],
+      "category": "normal",
+      "sha256": "fc137926ad8467d1c85405a78366894af995e541353f36411d2ef2e00d30a01f",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2001124845..2001129844"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "easone/Hersmunch",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "223/6/36/a"
+      },
+      "id": 3366,
+      "active": false,
+      "file": "solutions/21340/21340.223-6-36-a.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        227,
+        6,
+        32
+      ],
+      "category": "c",
+      "sha256": "d858546a3ff1dc4a111b0beb4d8ca41ac671fbc7b59357ccc6351f995f0969af",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2079444695..2079449694"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 2360,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "achievement": true,
+      "credits": "LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "227/6/32/ac"
+      },
+      "id": 3367,
+      "active": false,
+      "file": "solutions/21340/21340.227-6-32-ac.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        227,
+        6,
+        35
+      ],
+      "category": "normal",
+      "sha256": "703ca319c4793009b06dc9c09df9f5d5f0cc8538ee21fef6f2cac36176f1bde2",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "582696081..582701080"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "easone/Hersmunch",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "227/6/35/a"
+      },
+      "id": 3368,
+      "active": false,
+      "file": "solutions/21340/21340.227-6-35-a.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        228,
+        6,
+        28
+      ],
+      "category": "normal",
+      "sha256": "2fd5686c540a3cdfbc5fa3d2a4233ebf943b7378bc1977301973e96bd3419b16",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1195642920..1195647919"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Brian142857/Hersmunch",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "228/6/28/a"
+      },
+      "id": 3369,
+      "active": false,
+      "file": "solutions/21340/21340.228-6-28-a.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        233,
+        6,
+        27
+      ],
+      "category": "normal",
+      "sha256": "b20a217e3ffa677c4b87c84f79067486d1e4eb6226065d773c890bedf0e2203a",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2107012772..2107017771"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "jpgrossman",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "233/6/27/a"
+      },
+      "id": 3370,
+      "active": false,
+      "file": "solutions/21340/21340.233-6-27-a.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        241,
+        6,
+        26
+      ],
+      "category": "normal",
+      "sha256": "ee6ee28262a7cea440398ec9300c857af8d71a6868091ad64e865a47c72f5bd4",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2103503335..2103508334"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "241/6/26/a"
+      },
+      "id": 3371,
+      "active": false,
+      "file": "solutions/21340/21340.241-6-26-a.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        260,
+        6,
+        25
+      ],
+      "category": "normal",
+      "sha256": "b8324006488ac588fd74e8205cfe8c2a572fbb533e2fc7b3b0396b59e2566dc6",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "346597354..346602353"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "260/6/25/a"
+      },
+      "id": 3372,
+      "active": false,
+      "file": "solutions/21340/21340.260-6-25-a.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        282,
+        6,
+        19
+      ],
+      "category": "normal",
+      "sha256": "267c5ea1b5bcbff15f77fc860ac96ab851aa005671a94a246b03123c6bc644f7",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1566439631..1566444630"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "282/6/19/a"
+      },
+      "id": 3373,
+      "active": false,
+      "file": "solutions/21340/21340.282-6-19-a.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        453,
+        6,
+        18
+      ],
+      "category": "normal",
+      "sha256": "e15c5fecb2b65fd7635416182edee2e02550c752cab1036844904ee42f602961",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1058100095..1058105094"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "easone",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "453/6/18/a"
+      },
+      "id": 3374,
+      "active": false,
+      "file": "solutions/21340/21340.453-6-18-a.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        480,
+        6,
+        17
+      ],
+      "category": "normal",
+      "sha256": "6337ae6c4601adc57a175a0e1706d592ff278f49f3dee247ee38a76bf9916afe",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2128924485..2128929484"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "easone",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "480/6/17/a"
+      },
+      "id": 3375,
+      "active": false,
+      "file": "solutions/21340/21340.480-6-17-a.txt"
+    },
+    {
+      "puzzle": "21340",
+      "score": [
+        494,
+        6,
+        16
+      ],
+      "category": "normal",
+      "sha256": "acab39ecc6cd24e8636d2b397cc7904945fde7fb27813614dd10929e20af293e",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "744417487..744422486"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "jpgrossman",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "494/6/16/a"
+      },
+      "id": 3376,
+      "active": false,
+      "file": "solutions/21340/21340.494-6-16-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        184,
+        8,
+        60
+      ],
+      "category": "normal",
+      "sha256": "199b46a12708c6cff644321ab9a3bbb023dd084c5a47c1a1ea36681252a08944",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "523764049..523769048"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "184/8/60/a"
+      },
+      "id": 3377,
+      "active": false,
+      "file": "solutions/42656/42656.184-8-60-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        211,
+        6,
+        51
+      ],
+      "category": "c",
+      "sha256": "c6e36dd1364fc9573561d8d89082d2a0094916b7ed023865bdd08c5b847ecce3",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1179667146..1179672145"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 4097,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "211/6/51/ac"
+      },
+      "id": 3378,
+      "active": false,
+      "file": "solutions/42656/42656.211-6-51-ac.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        213,
+        6,
+        52
+      ],
+      "category": "normal",
+      "sha256": "ef363103572bcbed2e7f2039a33d0c356cf8eb385ab6c5905194eb10ed8b0a3c",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "670397692..670402691"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "213/6/52/a"
+      },
+      "id": 3379,
+      "active": false,
+      "file": "solutions/42656/42656.213-6-52-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        214,
+        6,
+        51
+      ],
+      "category": "normal",
+      "sha256": "8530f25d8f9255c8d925045e10bb98c2c4d4b6dac2c412ed0e86daf0d72de209",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1653053504..1653058503"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "214/6/51/a"
+      },
+      "id": 3380,
+      "active": false,
+      "file": "solutions/42656/42656.214-6-51-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        215,
+        6,
+        49
+      ],
+      "category": "normal",
+      "sha256": "b8329d0af8c7060da56f66d7b30b4eabb2b44dbe6e334d5f3792fc147168aca3",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1409874167..1409879166"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "215/6/49/a"
+      },
+      "id": 3381,
+      "active": false,
+      "file": "solutions/42656/42656.215-6-49-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        221,
+        6,
+        46
+      ],
+      "category": "normal",
+      "sha256": "c5cdbb0700758f3c5c02bf654ae4a1fd67ccbcb392a95b76893f3bb12c86a601",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "604106330..604111329"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "221/6/46/a"
+      },
+      "id": 3382,
+      "active": false,
+      "file": "solutions/42656/42656.221-6-46-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        222,
+        5,
+        61
+      ],
+      "category": "normal",
+      "sha256": "5400f299d69c9a2b5f776868611c0af3c9dc92c81da1a2971f380a7fef882fb1",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1391217257..1391222256"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "222/5/61/a"
+      },
+      "id": 3383,
+      "active": false,
+      "file": "solutions/42656/42656.222-5-61-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        223,
+        4,
+        49
+      ],
+      "category": "c",
+      "sha256": "49660c2a5af332fef6253bc617385e74dfd60946df0e31869131f8abf3cb99a1",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1793407954..1793412953"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 4082,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "223/4/49/ac"
+      },
+      "id": 3384,
+      "active": false,
+      "file": "solutions/42656/42656.223-4-49-ac.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        224,
+        4,
+        59
+      ],
+      "category": "normal",
+      "sha256": "df8216165fdccf4cb2b5acc28a02efaab3661698bc902d5733240cbf711c91f7",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "430051900..430056899"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "224/4/59/a"
+      },
+      "id": 3385,
+      "active": false,
+      "file": "solutions/42656/42656.224-4-59-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        225,
+        4,
+        50
+      ],
+      "category": "normal",
+      "sha256": "7b4ccb0001f5c80e67c3e53d938cb198ed50cd0ccbf7adab05141fdfb10109ea",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1028030838..1028035837"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "225/4/50/a"
+      },
+      "id": 3386,
+      "active": false,
+      "file": "solutions/42656/42656.225-4-50-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        226,
+        4,
+        49
+      ],
+      "category": "normal",
+      "sha256": "e668de1eb768b8efd164421e1682c11ae73131f3123e6ddfad40e4e48a37b48d",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1235971287..1235976286"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "226/4/49/a"
+      },
+      "id": 3387,
+      "active": false,
+      "file": "solutions/42656/42656.226-4-49-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        227,
+        4,
+        47
+      ],
+      "category": "normal",
+      "sha256": "0c49f11785abdbee5677eda98bde1cb29c9785bafa0402890e1b00c375cca246",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1371116885..1371121884"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest/12345AIII",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "227/4/47/a"
+      },
+      "id": 3388,
+      "active": false,
+      "file": "solutions/42656/42656.227-4-47-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        238,
+        4,
+        45
+      ],
+      "category": "normal",
+      "sha256": "3fc9c393c5af9ee16e863fd5e98b4a80656ca822290be6c3d498816fc2a3f2e8",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "375175383..375180382"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "238/4/45/a"
+      },
+      "id": 3389,
+      "active": false,
+      "file": "solutions/42656/42656.238-4-45-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        239,
+        4,
+        44
+      ],
+      "category": "normal",
+      "sha256": "d6211cd5937533acbdc12bcfdcfd830b04e2963828f8b374e3e6507b422607a4",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "880067630..880072629"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "239/4/44/a"
+      },
+      "id": 3390,
+      "active": false,
+      "file": "solutions/42656/42656.239-4-44-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        250,
+        4,
+        43
+      ],
+      "category": "normal",
+      "sha256": "bb544894a5fe41ad9c3908dff8dc4b7e425a3df5b06ba3c36a844a2aa9d1deaa",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1544594062..1544599061"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Grimmy/easone",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "250/4/43/a"
+      },
+      "id": 3391,
+      "active": false,
+      "file": "solutions/42656/42656.250-4-43-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        251,
+        4,
+        41
+      ],
+      "category": "normal",
+      "sha256": "149f58ba69b97937861afabd1f0759ab95dcf65552c030c04cc7fbff486d2856",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2002423869..2002428868"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Grimmy/easone",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "251/4/41/a"
+      },
+      "id": 3392,
+      "active": false,
+      "file": "solutions/42656/42656.251-4-41-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        255,
+        4,
+        40
+      ],
+      "category": "normal",
+      "sha256": "725df8dc42e690ec830b5f029928bcb4279490b5be42ebac4b84561c81b920aa",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "729026718..729031717"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Grimmy/easone",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "255/4/40/a"
+      },
+      "id": 3393,
+      "active": false,
+      "file": "solutions/42656/42656.255-4-40-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        262,
+        4,
+        39
+      ],
+      "category": "normal",
+      "sha256": "b954cb5e7eea1213d9063a100708d1c6e33f99f584ec3d3f99b86ce88ebc7ff2",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1407932510..1407937509"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Grimmy/easone",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "262/4/39/a"
+      },
+      "id": 3394,
+      "active": false,
+      "file": "solutions/42656/42656.262-4-39-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        265,
+        4,
+        38
+      ],
+      "category": "normal",
+      "sha256": "46d7cf17ef48052c5d1dc2a48b7fc485e7a20c6f267b3d4171fa37ffffa41407",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "598005823..598010822"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Grimmy/easone",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "265/4/38/a"
+      },
+      "id": 3395,
+      "active": false,
+      "file": "solutions/42656/42656.265-4-38-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        275,
+        5,
+        35
+      ],
+      "category": "normal",
+      "sha256": "e70f92415d462f5502685f396cf3d8fe5d2535d635d9b4a55e25a002632004f4",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "609418452..609423451"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Brian142857",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "275/5/35/a"
+      },
+      "id": 3396,
+      "active": false,
+      "file": "solutions/42656/42656.275-5-35-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        287,
+        4,
+        37
+      ],
+      "category": "normal",
+      "sha256": "5ccb97a21c587b68dca622a48ba0c44a4b6f4de0d4113f59d3b3cb3cd3584282",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2122711465..2122716464"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Grimmy/easone",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "287/4/37/a"
+      },
+      "id": 3397,
+      "active": false,
+      "file": "solutions/42656/42656.287-4-37-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        287,
+        5,
+        33
+      ],
+      "category": "normal",
+      "sha256": "9a90146dc4cd19736c5435614a64c5498e3b7117546c8d1c21b891b6c989781e",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "88897114..88902113"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Brian142857",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "287/5/33/a"
+      },
+      "id": 3398,
+      "active": false,
+      "file": "solutions/42656/42656.287-5-33-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        300,
+        4,
+        36
+      ],
+      "category": "normal",
+      "sha256": "a8bf2189b7c7d8b3cd86857201e522c3c1e58526404415e5b0d5c10a038f5303",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1702940925..1702945924"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Grimmy/easone",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "300/4/36/a"
+      },
+      "id": 3399,
+      "active": false,
+      "file": "solutions/42656/42656.300-4-36-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        320,
+        4,
+        34
+      ],
+      "category": "normal",
+      "sha256": "1772a43f3e0b59be212e9096fef2801bb3ca7bc10870066ed6e5a0d9a8a53f39",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1212786074..1212791073"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Grimmy/easone",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "320/4/34/a"
+      },
+      "id": 3400,
+      "active": false,
+      "file": "solutions/42656/42656.320-4-34-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        338,
+        8,
+        32
+      ],
+      "category": "normal",
+      "sha256": "d45f269ae929e04c95bf342be846dae16b456eca585260ecdd979d3f8fddcd8e",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "404914104..404919103"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "338/8/32/a"
+      },
+      "id": 3401,
+      "active": false,
+      "file": "solutions/42656/42656.338-8-32-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        366,
+        8,
+        31
+      ],
+      "category": "normal",
+      "sha256": "d2ca1d839826d67e0888fe7266a6d16922dfe1815ec4c4f9ef1ad4e6377b9e35",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "624712389..624717388"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "366/8/31/a"
+      },
+      "id": 3402,
+      "active": false,
+      "file": "solutions/42656/42656.366-8-31-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        371,
+        7,
+        32
+      ],
+      "category": "normal",
+      "sha256": "895417edcc018d4a34082abb2d8e4df7dfa1ad85cb1399069597ffeec21f0fc4",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2059217595..2059222594"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Brian142857/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "371/7/32/a"
+      },
+      "id": 3403,
+      "active": false,
+      "file": "solutions/42656/42656.371-7-32-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        382,
+        7,
+        31
+      ],
+      "category": "normal",
+      "sha256": "f941e11f5c877e9b03864238bee2f91aa469857a11306f665d28c93284fef11b",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1136955935..1136960934"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Brian142857/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "382/7/31/a"
+      },
+      "id": 3404,
+      "active": false,
+      "file": "solutions/42656/42656.382-7-31-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        387,
+        6,
+        31
+      ],
+      "category": "normal",
+      "sha256": "fb8c305122c3a0de85a88561aa2c66c3df90803417d58878dd76e5fc18791a3f",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1441569840..1441574839"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Brian142857/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "387/6/31/a"
+      },
+      "id": 3405,
+      "active": false,
+      "file": "solutions/42656/42656.387-6-31-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        388,
+        6,
+        30
+      ],
+      "category": "normal",
+      "sha256": "dcd5f05f5ddcdb81db0ce5166d5b44593b58085a86b5896c18e63059f5798023",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "106269985..106274984"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "388/6/30/a"
+      },
+      "id": 3406,
+      "active": false,
+      "file": "solutions/42656/42656.388-6-30-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        424,
+        6,
+        29
+      ],
+      "category": "normal",
+      "sha256": "e19a3fd49e15f21f2b31732902e92ab8a5153b6ab2487ec109277a3b2282a573",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1124659070..1124664069"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "424/6/29/a"
+      },
+      "id": 3407,
+      "active": false,
+      "file": "solutions/42656/42656.424-6-29-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        445,
+        5,
+        32
+      ],
+      "category": "normal",
+      "sha256": "30abb324cda3b750f307f7985ad2e894207386cf917a03370160c88b6622a5f9",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1015492439..1015497438"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "445/5/32/a"
+      },
+      "id": 3408,
+      "active": false,
+      "file": "solutions/42656/42656.445-5-32-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        463,
+        5,
+        31
+      ],
+      "category": "normal",
+      "sha256": "4021ea63bd58eba55dd8279394a2aae0a39e26a55e5d075927291058d1d29dac",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1661686273..1661691272"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "463/5/31/a"
+      },
+      "id": 3409,
+      "active": false,
+      "file": "solutions/42656/42656.463-5-31-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        475,
+        5,
+        30
+      ],
+      "category": "normal",
+      "sha256": "926fe4de71d8bb7e4dff888f6c45050df537768accd51209bc3d454ec84136c9",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1483712645..1483717644"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "475/5/30/a"
+      },
+      "id": 3410,
+      "active": false,
+      "file": "solutions/42656/42656.475-5-30-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        505,
+        5,
+        29
+      ],
+      "category": "normal",
+      "sha256": "2e6fe2345f92821a6facf69dd1abedb490114f5e36af32f9942fd8503cfd84d0",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1951795234..1951800233"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "easone/Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "505/5/29/a"
+      },
+      "id": 3411,
+      "active": false,
+      "file": "solutions/42656/42656.505-5-29-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        509,
+        6,
+        28
+      ],
+      "category": "normal",
+      "sha256": "6af8588ee0181a082719554b1bdf90f9b33cc002396433f338b4d58306635b2d",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "879882202..879887201"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "easone",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "509/6/28/a"
+      },
+      "id": 3412,
+      "active": false,
+      "file": "solutions/42656/42656.509-6-28-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        521,
+        4,
+        33
+      ],
+      "category": "normal",
+      "sha256": "ac25c72b53aeb779e8fb946c5cf1c4e6cf372e3a1b64bd946fd91428911fbd7c",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2112120941..2112125940"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "easone",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "521/4/33/a"
+      },
+      "id": 3413,
+      "active": false,
+      "file": "solutions/42656/42656.521-4-33-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        535,
+        5,
+        28
+      ],
+      "category": "normal",
+      "sha256": "5b6dc6b51ad5100fca761301e28abfb678efd98dac16a62734bc7d20b7e30bde",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "2129872557..2129877556"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "easone/Hersmunch/LongingForRest",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "535/5/28/a"
+      },
+      "id": 3414,
+      "active": false,
+      "file": "solutions/42656/42656.535-5-28-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        557,
+        4,
+        31
+      ],
+      "category": "normal",
+      "sha256": "2dafa0786b7b00568aabc4f0dfd9462f557a41ed7a36de76f7a3c8396f16ab72",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1001621446..1001626445"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "easone",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "557/4/31/a"
+      },
+      "id": 3415,
+      "active": false,
+      "file": "solutions/42656/42656.557-4-31-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        557,
+        6,
+        27
+      ],
+      "category": "normal",
+      "sha256": "b86a6a74ed28bb2321b69bf6d9b30189ceb7f14d5a6246b0e1eb6d21fb29156f",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1562283922..1562288921"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest/easone",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "557/6/27/a"
+      },
+      "id": 3416,
+      "active": false,
+      "file": "solutions/42656/42656.557-6-27-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        588,
+        5,
+        27
+      ],
+      "category": "normal",
+      "sha256": "22470d4a03dda93e4700d46b5494ea5178a82a3abc06c48252e14314f385db96",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "788825976..788830975"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest/easone",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "588/5/27/a"
+      },
+      "id": 3417,
+      "active": false,
+      "file": "solutions/42656/42656.588-5-27-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        588,
+        6,
+        26
+      ],
+      "category": "normal",
+      "sha256": "033f59fc345671c02c01a05a4a1ba425c83fb977f09b8f99cc7a017bb9b55c1a",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "562268996..562273995"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "Hersmunch/LongingForRest/easone",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "588/6/26/a"
+      },
+      "id": 3418,
+      "active": false,
+      "file": "solutions/42656/42656.588-6-26-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        589,
+        4,
+        30
+      ],
+      "category": "normal",
+      "sha256": "c7039cf8c90b75b4c7573a4ca0ff2f3342d295281e6e4044824b0cd90512ad5b",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1036040147..1036045146"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "easone",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "589/4/30/a"
+      },
+      "id": 3419,
+      "active": false,
+      "file": "solutions/42656/42656.589-4-30-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        659,
+        5,
+        26
+      ],
+      "category": "normal",
+      "sha256": "a471757e17072f81fe2b698d2f24d64419f61370c3ae936ea988b50d391e9bb8",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "803503328..803508327"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "LongingForRest/easone/Hersmunch",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "659/5/26/a"
+      },
+      "id": 3420,
+      "active": false,
+      "file": "solutions/42656/42656.659-5-26-a.txt"
+    },
+    {
+      "puzzle": "42656",
+      "score": [
+        731,
+        4,
+        29
+      ],
+      "category": "normal",
+      "sha256": "0f6c551e034c4b2a6e6818f88b6a2f636ef0a2514ddd2549375700cd6b53037d",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "601564629..601569628"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "achievement": true,
+      "credits": "easone/LongingForRest/Hersmunch",
+      "source": {
+        "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+        "upstream_score": "731/4/29/a"
+      },
+      "id": 3421,
+      "active": false,
+      "file": "solutions/42656/42656.731-4-29-a.txt"
     }
   ],
   "upstream": {

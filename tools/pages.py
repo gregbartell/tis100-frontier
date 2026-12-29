@@ -4,7 +4,7 @@ from collections import defaultdict
 from math import prod
 from pathlib import Path
 
-from .board import CATEGORIES
+from .board import CATEGORIES, achievement_frontier
 from .catalog import PUZZLE_SETS, ROOT, SEGMENT_MAP
 
 
@@ -138,7 +138,7 @@ def render_summaries(puzzle_set, by_category):
         write_if_changed(directory / PAGES[category], content)
 
 
-def render_puzzle(puzzle_set, puzzle, by_category, by_id):
+def render_puzzle(puzzle_set, puzzle, by_category, by_id, achievement_rows):
     links = ["[Leaderboard](../README.md)"]
     if puzzle_set != SEGMENT_MAP:
         links.append(set_link(puzzle_set, "../"))
@@ -175,6 +175,29 @@ def render_puzzle(puzzle_set, puzzle, by_category, by_id):
                 str(e["id"]),
             ]
             lines.append("| " + " | ".join(cells) + " |")
+    achieved = achievement_rows.get(p, ())
+    if achieved:
+        lines.extend(
+            [
+                "",
+                f"## Achievement: {escape(puzzle['achievement'])}",
+                "",
+                "| Cycles / nodes / instructions and credits | Category | Method | Model | Based on | Ancestry | Submitted by | ID |",
+                "|---|---|---|---|---|---|---|---|",
+            ]
+        )
+        for e in sorted(achieved, key=lambda entry: entry["score"]):
+            cells = [
+                link(e, "../", set()),
+                escape(e["category"]),
+                escape(e.get("method", "")),
+                escape(e.get("model", "")),
+                base_links(e, by_id),
+                escape(e.get("ancestry", "")),
+                submitted_by(e),
+                str(e["id"]),
+            ]
+            lines.append("| " + " | ".join(cells) + " |")
     write_if_changed(ROOT / f"puzzles/{p}.md", "\n".join(lines) + "\n")
 
 
@@ -187,6 +210,12 @@ def render(board, puzzles=None):
     for e in board["entries"]:
         if e["active"]:
             by_category[e["category"]][e["puzzle"]].append(e)
+    achievement_rows = {
+        puzzle["id"]: achievement_frontier(board["entries"], puzzle["id"])
+        for puzzle_set in PUZZLE_SETS
+        for puzzle in puzzle_set["puzzles"]
+        if "achievement" in puzzle
+    }
     (ROOT / "puzzles").mkdir(exist_ok=True)
     for puzzle_set in PUZZLE_SETS:
         targets = (
@@ -198,4 +227,4 @@ def render(board, puzzles=None):
             continue
         render_summaries(puzzle_set, by_category)
         for puzzle in targets:
-            render_puzzle(puzzle_set, puzzle, by_category, by_id)
+            render_puzzle(puzzle_set, puzzle, by_category, by_id, achievement_rows)

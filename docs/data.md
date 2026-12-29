@@ -4,13 +4,13 @@
 
 ## Puzzle Sets and upstream snapshots
 
-The [catalog](../puzzles.json) orders Puzzle Sets and their puzzles. Each Puzzle Set has a display name and a slug. Its optional `upstream` directory enables synchronization. Built-in Puzzles use simulator IDs directly. Each Custom Puzzle has a `spec` path to its vendored Lua Spec. The flags `fixed_output` and `skips_invalid_seeds` control random testing.
+The [catalog](../puzzles.json) orders Puzzle Sets and their puzzles. Each Puzzle Set has a display name and a slug. Its optional `upstream` directory enables synchronization. Built-in Puzzles use simulator IDs directly. Each Custom Puzzle has a `spec` path to its vendored Lua Spec. The flags `fixed_output` and `skips_invalid_seeds` control random testing; `achievement` names a tracked Steam achievement.
 
 In schema version 3, `upstream.revision` is the upstream commit used for the last sync that changed the tracked trees. The workflow uses it in commit messages. The former `upstream.tree` becomes `upstream.trees`, a map from each synced upstream directory (such as `TIS_100_SEGMENT_MAP`) to its Git tree hash. An absent directory means the Puzzle Set still needs its initial import.
 
 ## Entries
 
-Filter by `active` for current scores. Each entry has a stable numeric ID, [puzzle ID](../puzzles.json), category (`normal`, `c`, `h`), score array in cycles/nodes/instructions order, credits, source, and optional method, model and ancestry. Imported credits retain the exact upstream spelling and formatting. Upstream imports omit `method` because upstream `solutions.psv` does not record structured method metadata. Only Frontier submissions record a declared `method`.
+Filter by `active` for the ordinary frontier. Each entry has a stable numeric ID, [puzzle ID](../puzzles.json), category (`normal`, `c`, `h`), score array in cycles/nodes/instructions order, credits, source, and optional method, model and ancestry. Entries for a tracked achievement puzzle also have an `achievement` boolean, measured from the verified save; this is independent of ordinary frontier activity. Saved entries on either the ordinary or achievement frontier live under `solutions/`. Achievement save filenames include an `-a` marker (before any category suffix). Score-only upstream entries do not get the `achievement` field, and retain any upstream `/a` marker in `source.upstream_score`. Imported credits retain the exact upstream spelling and formatting. Upstream imports omit `method` because upstream `solutions.psv` does not record structured method metadata. Only Frontier submissions record a declared `method`.
 
 For submissions, `source.submitter` is the GitHub account that opened `source.pr`. The optional `based_on` array contains numeric entry IDs or pinned community save URLs. Resolve IDs against the full list, including archived entries. Each submission stores the combined credits at acceptance, while program links follow later moves into the archive.
 

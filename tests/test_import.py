@@ -77,6 +77,18 @@ class Sync(unittest.TestCase):
             with self.subTest(credits=entry["credits"]):
                 self.assertNotIn("method", entry)
 
+    def test_score_only_achievement_marker_is_not_verified_achievement(self):
+        puzzle = self.source / "TIS_100_SEGMENT_MAP/00150"
+        (puzzle / "solutions.psv").write_text("100/3/5/a|Pat\n")
+        revision = self.commit()
+        board = {"entries": []}
+        sync(board, {}, self.repo, self.work, verify=self.fail_verification)
+
+        entry = board["entries"][0]
+        self.assertEqual(entry["source"]["upstream_score"], "100/3/5/a")
+        self.assertNotIn("achievement", entry)
+        self.assertEqual(board["upstream"]["revision"], revision)
+
     def test_new_sets_import_in_full_at_the_same_revision(self):
         self.publish(self.segment, "84/5/9")
         self.publish(self.directory, "336/11/65")

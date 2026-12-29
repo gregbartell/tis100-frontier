@@ -10,11 +10,12 @@ Edit [the overview template](overview.md) for the root README. Rendering writes 
 
 The daily Frontier workflow checks each Puzzle Set with an upstream directory in the [catalog](../puzzles.json). Use its sync dispatch for an immediate check or run `python3 -m tools.manage sync` locally. Schema version 3 tracks each directory independently in [`upstream.trees`](data.md#puzzle-sets-and-upstream-snapshots).
 
-A missing tree triggers a full import for that Puzzle Set, even at the recorded revision. Unchanged trees are skipped. For changed trees, sync tests only new or changed saves and considers score-only rows from updated score lists. Only qualifying frontier entries are accepted. A verified save can fill an identical score-only entry. Source removals leave accepted scores intact. Later displaced saves are archived.
+A missing tree triggers a full import for that Puzzle Set, even at the recorded revision. Unchanged trees are skipped. For changed trees, sync tests only new or changed saves and considers score-only rows from updated score lists. Only entries qualifying for the ordinary or a tracked achievement frontier are accepted. A verified save can fill an identical score-only entry. Source removals leave accepted scores intact. Later displaced saves are archived.
 
 ## Challenges and upgrades
 
 - To add a Regression Seed, run `python3 -m tools.manage regression PUZZLE SEED`. Fixed-Output Puzzles cannot take Regression Seeds. Review reclassification of that puzzle, including archived entries.
+- To reverify one puzzle only, run `python3 -m tools.manage reverify --puzzle PUZZLE`; this also backfills tracked achievement flags from simulator results.
 - For a disqualification, run `python3 -m tools.manage disqualify ID "Reason and issue URL"`. Check the restored scores and archive.
 - For a simulator or LuaJIT upgrade, update the relevant pin in [`simulator.sha`](../simulator.sha) or [`tools/build.sh`](../tools/build.sh) to a reviewed full commit and run `python3 -m tools.manage reverify`. Submit the pin, receipts and all frontier changes in one migration commit through a maintainer PR.
 

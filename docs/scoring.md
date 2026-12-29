@@ -12,7 +12,9 @@ The [pinned simulator](../simulator.sha) must parse the save in strict mode and 
 | Cheat (/c) | Above 5% but below 100% | /c and /h |
 | Hardcoded (/h) | At most 5% | /h |
 
-The simulator assigns the category. Achievement flags have no effect. An equal score wins across categories in the order shown. Within a category, the first accepted score wins. A verified save may fill an identical score-only entry. The verified program carries its own credits and the original score remains in history.
+The simulator assigns the category. Achievement status does not affect the ordinary frontier. An equal score wins across categories in the order shown. Within a category, the first accepted score wins. A verified save may fill an identical score-only entry. The verified program carries its own credits and the original score remains in history.
+
+Frontier separately tracks verified scores for the three Steam achievements recognized by the leaderboard bot: BUSY_LOOP (SELF-TEST DIAGNOSTIC), UNCONDITIONAL (SIGNAL COMPARATOR), and NO_MEMORY (SEQUENCE REVERSER). Achievement status comes from the simulator, and each puzzle page shows an achievement-only frontier alongside the ordinary category tables. A save is accepted if it qualifies for either frontier. Saves on either frontier remain under `solutions/`; only saves on neither are archived. An achievement-only entry remains inactive in the ordinary frontier, but is linked in the achievement table. A solution can appear in both views; its normal, cheat or hardcoded category is unchanged. Upstream achievement markers without a verifiable save remain source metadata and are not included in the verified achievement frontier.
 
 Fixed-Output Puzzles run fixed tests only and qualify as Normal when they pass. These include Image Test Patterns 1 through 4 and Tournament 2018's Image Test Pattern: Hwair.
 
