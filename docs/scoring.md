@@ -16,7 +16,7 @@ The simulator assigns the category. Achievement flags have no effect. An equal s
 
 Fixed-Output Puzzles run fixed tests only and qualify as Normal when they pass. These include Image Test Patterns 1 through 4 and Tournament 2018's Image Test Pattern: Hwair.
 
-For other puzzles, we run seeds 0 through 999, 5,000 fresh consecutive seeds and the puzzle's [Regression Seeds](../regressions.json) together. Exposure Mask Viewer skips invalid seeds. Receipts give the actual counts. A sample cannot prove correctness on every input.
+For other puzzles, we configure 100,000 seeds: the consecutive range starting at 100000, shortened by the number of registered [Regression Seeds](../regressions.json), plus every registered seed individually. This matches the leaderboard bot's deterministic seed selection. The simulator may stop early at its total-cycle limit, and Exposure Mask Viewer skips invalid seeds, so receipts give the actual number of tests run. A fixed suite cannot prove correctness on every input.
 
 ## Reading the tables
 

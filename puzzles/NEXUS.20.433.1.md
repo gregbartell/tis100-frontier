@@ -60,6 +60,7 @@
 | [📄 **196**/10/139 LongingForRest/Hersmunch](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.196-10-139-c.txt) |  |  |  |  |  | 1960 |
 | [📄 197/10/138 LongingForRest/Hersmunch](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.197-10-138-c.txt) |  |  |  |  |  | 1962 |
 | [📄 204/10/132 LongingForRest/Hersmunch](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.204-10-132-c.txt) |  |  |  |  |  | 1963 |
+| [📄 208/10/131 LongingForRest/Hersmunch](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.208-10-131-c.txt) |  |  |  |  |  | 1966 |
 | [📄 544/11/96 Csaboka/LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.544-11-96-c.txt) |  |  |  |  |  | 1976 |
 | [📄 559/11/95 Csaboka/LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.559-11-95-c.txt) |  |  |  |  |  | 1977 |
 | [📄 569/11/94 Csaboka/LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.569-11-94-c.txt) |  |  |  |  |  | 1978 |
@@ -118,6 +119,5 @@
 | [📄 146/11/136 LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.146-11-136-h.txt) |  |  |  |  |  | 1958 |
 | [📄 196/**10**/137 LongingForRest/Hersmunch](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.196-10-137-h.txt) |  |  |  |  |  | 1959 |
 | [📄 197/**10**/136 LongingForRest/Hersmunch](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.197-10-136-h.txt) |  |  |  |  |  | 1961 |
-| [📄 208/**10**/131 LongingForRest/Hersmunch](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.208-10-131-h.txt) |  |  |  |  |  | 1966 |
 | [📄 246/**10**/130 LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.246-10-130-h.txt) |  |  |  |  |  | 1971 |
 | [📄 290/**10**/**129** LongingForRest](../solutions/NEXUS.20.433.1/NEXUS.20.433.1.290-10-129-h.txt) |  |  |  |  |  | 1972 |

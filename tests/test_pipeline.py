@@ -11,10 +11,10 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(result["score"], [336, 11, 65])
         receipt = result["receipt"]
         self.assertNotIn("spec", receipt)
-        self.assertGreaterEqual(receipt["ran"], 6006)
+        self.assertEqual(receipt["ran"], 100000)
         self.assertLessEqual(
             {"200009", "200031", "200713", "201163", "204958", "207559"},
-            set(receipt["ranges"][2:]),
+            set(receipt["ranges"][1:]),
         )
 
     def test_tournament_uses_numeric_lua_spec_seed(self):
@@ -23,8 +23,8 @@ class Pipeline(unittest.TestCase):
         # A nonnumeric Lua Spec filename gives 174 cycles with base seed 0.
         self.assertEqual(result["score"], [177, 6, 43])
         receipt = result["receipt"]
-        self.assertGreaterEqual(receipt["ran"], 6001)
-        self.assertIn("222666", receipt["ranges"][2:])
+        self.assertEqual(receipt["ran"], 100000)
+        self.assertIn("222666", receipt["ranges"][1:])
         self.assertEqual(
             receipt["spec"],
             "a41839640766fd294358d4b06ce5f413fdbb8d75a905c4d9883cab3a47c9062f",
