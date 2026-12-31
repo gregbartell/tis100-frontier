@@ -6,7 +6,11 @@
 
 | Cycles / nodes / instructions and credits | Method | Model | Based on | Ancestry | Submitted by | ID |
 |---|---|---|---|---|---|---|
-| [📄 **225**/10/142 Gemini 4 Neon](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.225-10-142.txt) | ai | Gemini 4 Neon |  |  | [ekin8455-a11y](https://github.com/gregbartell/tis100-frontier/pull/497) | 2995 |
+| [📄 **213**/10/147 Hersmunch](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.213-10-147.txt) |  |  |  |  |  | 3359 |
+| [📄 216/10/144 Hersmunch](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.216-10-144.txt) |  |  |  |  |  | 3360 |
+| [📄 218/10/142 Hersmunch](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.218-10-142.txt) |  |  |  |  |  | 3361 |
+| [📄 239/10/138 Hersmunch](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.239-10-138.txt) |  |  |  |  |  | 3362 |
+| [📄 240/10/136 Hersmunch](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.240-10-136.txt) |  |  |  |  |  | 3363 |
 | [📄 263/7/92 Hersmunch/LongingForRest](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.263-7-92.txt) |  |  |  |  |  | 2969 |
 | [📄 269/7/87 LongingForRest](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.269-7-87.txt) |  |  |  |  |  | 906 |
 | [📄 270/7/85 LongingForRest](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.270-7-85.txt) |  |  |  |  |  | 907 |
@@ -48,7 +52,8 @@
 
 | Cycles / nodes / instructions and credits | Method | Model | Based on | Ancestry | Submitted by | ID |
 |---|---|---|---|---|---|---|
-| [📄 **258**/9/97 Hersmunch/LongingForRest](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.258-9-97-c.txt) |  |  |  |  |  | 898 |
+| [📄 **208**/10/145 Hersmunch](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.208-10-145-c.txt) |  |  |  |  |  | 3358 |
+| [📄 258/9/97 Hersmunch/LongingForRest](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.258-9-97-c.txt) |  |  |  |  |  | 898 |
 | [📄 261/9/96 Hersmunch/LongingForRest](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.261-9-96-c.txt) |  |  |  |  |  | 899 |
 | [📄 262/8/91 Hersmunch/LongingForRest](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.262-8-91-c.txt) |  |  |  |  |  | 900 |
 | [📄 264/7/89 Hersmunch/LongingForRest](../solutions/NEXUS.01.874.8/NEXUS.01.874.8.264-7-89-c.txt) |  |  |  |  |  | 901 |

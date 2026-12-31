@@ -95246,8 +95246,8 @@
         "submitter": "ekin8455-a11y"
       },
       "id": 2995,
-      "active": true,
-      "file": "solutions/NEXUS.01.874.8/NEXUS.01.874.8.225-10-142.txt"
+      "active": false,
+      "file": "archive/2995.txt"
     },
     {
       "puzzle": "63534",
@@ -108091,13 +108091,187 @@
       "id": 3357,
       "active": true,
       "file": "solutions/41427/41427.126-10-122-c.txt"
+    },
+    {
+      "puzzle": "NEXUS.01.874.8",
+      "score": [
+        208,
+        10,
+        145
+      ],
+      "category": "c",
+      "sha256": "d6d60c52ab5354b8f5cfd33c1685f62908821d8a20bee30f27c3d7461d5ebf47",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "701644805..701649804"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 959,
+        "ran": 6000,
+        "first_failure": 0
+      },
+      "credits": "Hersmunch",
+      "source": {
+        "revision": "dc2ae835ae525cd95019ebf98052ba46ad11350c",
+        "upstream_score": "208/10/145/c"
+      },
+      "id": 3358,
+      "active": true,
+      "file": "solutions/NEXUS.01.874.8/NEXUS.01.874.8.208-10-145-c.txt"
+    },
+    {
+      "puzzle": "NEXUS.01.874.8",
+      "score": [
+        213,
+        10,
+        147
+      ],
+      "category": "normal",
+      "sha256": "d88dfd356479d0cc4acfcf3a5b5fa18b5024f5055058cbe8fe1b566a0137889b",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "299993176..299998175"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "Hersmunch",
+      "source": {
+        "revision": "dc2ae835ae525cd95019ebf98052ba46ad11350c",
+        "upstream_score": "213/10/147"
+      },
+      "id": 3359,
+      "active": true,
+      "file": "solutions/NEXUS.01.874.8/NEXUS.01.874.8.213-10-147.txt"
+    },
+    {
+      "puzzle": "NEXUS.01.874.8",
+      "score": [
+        216,
+        10,
+        144
+      ],
+      "category": "normal",
+      "sha256": "079ee6d1ee8067569854d1e6792b9aee0b79484d286ff3a0a53acca292e6f10c",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "266884617..266889616"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "Hersmunch",
+      "source": {
+        "revision": "dc2ae835ae525cd95019ebf98052ba46ad11350c",
+        "upstream_score": "216/10/144"
+      },
+      "id": 3360,
+      "active": true,
+      "file": "solutions/NEXUS.01.874.8/NEXUS.01.874.8.216-10-144.txt"
+    },
+    {
+      "puzzle": "NEXUS.01.874.8",
+      "score": [
+        218,
+        10,
+        142
+      ],
+      "category": "normal",
+      "sha256": "5950be77a3f2d2c210c4765c48e9c6cc7ea39e621633c4785054efceac82acb4",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "1700389528..1700394527"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "Hersmunch",
+      "source": {
+        "revision": "dc2ae835ae525cd95019ebf98052ba46ad11350c",
+        "upstream_score": "218/10/142"
+      },
+      "id": 3361,
+      "active": true,
+      "file": "solutions/NEXUS.01.874.8/NEXUS.01.874.8.218-10-142.txt"
+    },
+    {
+      "puzzle": "NEXUS.01.874.8",
+      "score": [
+        239,
+        10,
+        138
+      ],
+      "category": "normal",
+      "sha256": "39d02a6387d46905480a21d33d45f2d8bd72efc87fd039bfd9b17a73040e8b40",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "801468988..801473987"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "Hersmunch",
+      "source": {
+        "revision": "dc2ae835ae525cd95019ebf98052ba46ad11350c",
+        "upstream_score": "239/10/138"
+      },
+      "id": 3362,
+      "active": true,
+      "file": "solutions/NEXUS.01.874.8/NEXUS.01.874.8.239-10-138.txt"
+    },
+    {
+      "puzzle": "NEXUS.01.874.8",
+      "score": [
+        240,
+        10,
+        136
+      ],
+      "category": "normal",
+      "sha256": "2f425d9cb3e30808ca313259cf8f925a1b360b3fde79b508d3397ef91a89e2ef",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [
+          "0..999",
+          "694932053..694937052"
+        ],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 6000,
+        "ran": 6000,
+        "first_failure": null
+      },
+      "credits": "Hersmunch",
+      "source": {
+        "revision": "dc2ae835ae525cd95019ebf98052ba46ad11350c",
+        "upstream_score": "240/10/136"
+      },
+      "id": 3363,
+      "active": true,
+      "file": "solutions/NEXUS.01.874.8/NEXUS.01.874.8.240-10-136.txt"
     }
   ],
   "upstream": {
-    "revision": "2ff098590cda859c50f28e86f3596ece669a12d7",
+    "revision": "dc2ae835ae525cd95019ebf98052ba46ad11350c",
     "trees": {
       "TIS_100_SEGMENT_MAP": "0bc84018789d2260e45230b366619705cdf98de7",
-      "TIS_NET_DIRECTORY": "1e72e0afae08e17367aadb2979c4cef8303cb0a1",
+      "TIS_NET_DIRECTORY": "d165d1df93c3e572e11d4b1daa4c093c6afa5d92",
       "TOURNAMENT_2018": "bd69ce25cd40181564491ebd1a8c60790c42e316"
     }
   }
