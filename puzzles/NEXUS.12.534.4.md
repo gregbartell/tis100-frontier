@@ -6,7 +6,8 @@
 
 | Cycles / nodes / instructions and credits | Method | Model | Based on | Ancestry | Submitted by | ID |
 |---|---|---|---|---|---|---|
-| [📄 **1166**/6/34 Hersmunch](../solutions/NEXUS.12.534.4/NEXUS.12.534.4.1166-6-34.txt) |  |  |  |  |  | 1534 |
+| [📄 **1166**/5/36 Hersmunch/easone](../solutions/NEXUS.12.534.4/NEXUS.12.534.4.1166-5-36.txt) |  |  |  |  |  | 3364 |
+| [📄 **1166**/6/33 Hersmunch/easone](../solutions/NEXUS.12.534.4/NEXUS.12.534.4.1166-6-33.txt) |  |  |  |  |  | 3365 |
 | [📄 **1166**/7/30 Hersmunch](../solutions/NEXUS.12.534.4/NEXUS.12.534.4.1166-7-30.txt) |  |  |  |  |  | 1535 |
 | [📄 1167/6/31 Hersmunch](../solutions/NEXUS.12.534.4/NEXUS.12.534.4.1167-6-31.txt) |  |  |  |  |  | 1536 |
 | [📄 1167/7/27 Hersmunch](../solutions/NEXUS.12.534.4/NEXUS.12.534.4.1167-7-27.txt) |  |  |  |  |  | 1537 |

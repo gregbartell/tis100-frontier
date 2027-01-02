@@ -47698,8 +47698,8 @@
         "upstream_score": "1166/6/34"
       },
       "id": 1534,
-      "active": true,
-      "file": "solutions/NEXUS.12.534.4/NEXUS.12.534.4.1166-6-34.txt"
+      "active": false,
+      "file": "archive/1534.txt"
     },
     {
       "puzzle": "NEXUS.12.534.4",
@@ -108265,13 +108265,65 @@
       "id": 3363,
       "active": true,
       "file": "solutions/NEXUS.01.874.8/NEXUS.01.874.8.240-10-136.txt"
+    },
+    {
+      "puzzle": "NEXUS.12.534.4",
+      "score": [
+        1166,
+        5,
+        36
+      ],
+      "category": "normal",
+      "sha256": "fbbc09661c6e2940183745b1662a3d2c25048ebf08f03366165380a4209f0333",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 0,
+        "ran": 0,
+        "first_failure": null
+      },
+      "credits": "Hersmunch/easone",
+      "source": {
+        "revision": "2ac07a5cddc961d9ce633361ddad9acb0a22d95f",
+        "upstream_score": "1166/5/36"
+      },
+      "id": 3364,
+      "active": true,
+      "file": "solutions/NEXUS.12.534.4/NEXUS.12.534.4.1166-5-36.txt"
+    },
+    {
+      "puzzle": "NEXUS.12.534.4",
+      "score": [
+        1166,
+        6,
+        33
+      ],
+      "category": "normal",
+      "sha256": "aebf035e603ce321943408c2b7bdb23cf2fb2cf92bd7572f8056b3372d187e25",
+      "receipt": {
+        "simulator": "b23fa10e8425585bf4ab02b5fbf553b45a5648de",
+        "ranges": [],
+        "regression": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passed": 0,
+        "ran": 0,
+        "first_failure": null
+      },
+      "credits": "Hersmunch/easone",
+      "source": {
+        "revision": "2ac07a5cddc961d9ce633361ddad9acb0a22d95f",
+        "upstream_score": "1166/6/33"
+      },
+      "id": 3365,
+      "active": true,
+      "file": "solutions/NEXUS.12.534.4/NEXUS.12.534.4.1166-6-33.txt"
     }
   ],
   "upstream": {
-    "revision": "dc2ae835ae525cd95019ebf98052ba46ad11350c",
+    "revision": "2ac07a5cddc961d9ce633361ddad9acb0a22d95f",
     "trees": {
       "TIS_100_SEGMENT_MAP": "0bc84018789d2260e45230b366619705cdf98de7",
-      "TIS_NET_DIRECTORY": "d165d1df93c3e572e11d4b1daa4c093c6afa5d92",
+      "TIS_NET_DIRECTORY": "4e2f78b88b94051ee57dbbac7473fc9f38140e3e",
       "TOURNAMENT_2018": "bd69ce25cd40181564491ebd1a8c60790c42e316"
     }
   }
